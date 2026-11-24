@@ -37,8 +37,8 @@ const drift=driftWindow.I18N;
 const urls=[];
 // Store listings; cards link straight to installation where a store exists.
 // Firefox-only listings: an extra card link next to Releases.
-const firefox={'video-drift':'https://addons.mozilla.org/firefox/addon/video-drift-floating-player/',snapt:'https://addons.mozilla.org/firefox/addon/snapt-screenshots-images/'};
-const stores={'video-glow':['https://chromewebstore.google.com/detail/bjgbalkabocifimhnhbcnomeknpbhkea','https://addons.mozilla.org/firefox/addon/video-glow/'],leveler:['https://chromewebstore.google.com/detail/phbjpipnbhffcegccfbbfabbhmgaelko','https://addons.mozilla.org/firefox/addon/leveler/']};
+const firefox={snapt:'https://addons.mozilla.org/firefox/addon/snapt-screenshots-images/'};
+const stores={'video-glow':['https://chromewebstore.google.com/detail/bjgbalkabocifimhnhbcnomeknpbhkea','https://addons.mozilla.org/firefox/addon/video-glow/'],leveler:['https://chromewebstore.google.com/detail/phbjpipnbhffcegccfbbfabbhmgaelko','https://addons.mozilla.org/firefox/addon/leveler/'],'video-drift':['https://chromewebstore.google.com/detail/bphdaamcfgjhecpjhoklmionmhoemocd','https://addons.mozilla.org/firefox/addon/video-drift-floating-player/']};
 // Chrome listings of projects whose main download is not the extension.
 const chrome={snapt:'https://chromewebstore.google.com/detail/cgojajobdffefmabijahgncknakoegic'};
 const repos={'video-glow':'video-glow',leveler:'leveler',snapt:'snapt','video-drift':'video-drift',koly:'koly',blackoutmode:'blackoutmode',tukk:'tukk','uni-homebot':'uni-homebot'};
@@ -94,7 +94,7 @@ const gets={
   'video-glow':[['Chrome',stores['video-glow'][0]],['Firefox',stores['video-glow'][1]]],
   leveler:[['Chrome',stores.leveler[0]],['Firefox',stores.leveler[1]]],
   snapt:[['Windows, macOS, Linux','https://github.com/vkardin/snapt/releases/latest'],['Chrome',chrome.snapt],['Firefox',firefox.snapt]],
-  'video-drift':[['Firefox',firefox['video-drift']]],
+  'video-drift':[['Chrome',stores['video-drift'][0]],['Firefox',stores['video-drift'][1]]],
   koly:[['Android','https://github.com/vkardin/koly/releases/download/android-v1.0.0/koly-1.0.0.apk'],['Windows','https://github.com/vkardin/koly/releases/download/desktop-v1.0.0/koly-widget-1.0.0-setup.exe']],
   blackoutmode:[['Windows','https://github.com/vkardin/blackoutmode/releases/latest']],
   tukk:[['Android','https://github.com/vkardin/tukk/releases/latest']],
