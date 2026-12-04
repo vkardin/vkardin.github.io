@@ -9,6 +9,7 @@ Canonical source for https://vkardin.github.io/ and the product websites:
 - `/uni-homebot/`
 - `/blackoutmode/` (including `/ru/` and `/uk/`)
 - `/tukk/` (including `/ru/` and `/uk/`)
+- `/klokko/` (including `/ru/` and `/uk/`)
 
 `/koly/` is published from the `koly` repository (`web/` plus the schedule data on its
 `gh-pages` branch), so its page lives there; the shared files it loads come from here.
@@ -41,7 +42,7 @@ To update pages:
 2. Run `npm ci`, `npm run build`, and `npm test` with Node.js 24.
 3. Commit both source changes and the generated pages, sitemap and robots file.
 
-The build does not contact external services. Checks cover all 39 canonical
+The build does not contact external services. Checks cover all 45 canonical
 pages, reciprocal hreflang, local assets, internal links and anchors, JSON-LD,
 and runtime language stability with an opposite saved language preference.
 Browser checks are still needed for layout and interactive demos.

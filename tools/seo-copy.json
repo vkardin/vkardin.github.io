@@ -3,17 +3,17 @@
     "ru": [
       "vKardin — приложения и расширения с открытым кодом",
       "Небольшие программы, которые я делаю для себя и выкладываю для всех",
-      "Бесплатные инструменты vKardin с открытым кодом: подсветка видео, ровная громкость, плавающий плеер, скриншоты, домашний сервер, графики отключений света, экономия заряда ноутбука без света и жесты на телефоне."
+      "Бесплатные инструменты vKardin с открытым кодом: подсветка видео, ровная громкость, плавающий плеер, скриншоты, домашний сервер, графики отключений света, экономия заряда ноутбука без света, жесты на телефоне и экран зарядки для Android."
     ],
     "uk": [
       "vKardin — застосунки та розширення з відкритим кодом",
       "Невеликі програми, які я роблю для себе й викладаю для всіх",
-      "Безкоштовні інструменти vKardin з відкритим кодом: підсвічування відео, рівна гучність, плаваючий плеєр, знімки екрана, домашній сервер, графіки відключень світла, економія заряду ноутбука без світла й жести на телефоні."
+      "Безкоштовні інструменти vKardin з відкритим кодом: підсвічування відео, рівна гучність, плаваючий плеєр, знімки екрана, домашній сервер, графіки відключень світла, економія заряду ноутбука без світла, жести на телефоні та екран зарядки для Android."
     ],
     "en": [
       "vKardin — open-source apps and browser extensions",
       "Small programs I make for myself and share with everyone",
-      "Free, open-source tools by vKardin: video ambient light, even loudness, a floating player, screenshots, home server management, power outage schedules, laptop power saving during outages and phone gestures."
+      "Free, open-source tools by vKardin: video ambient light, even loudness, a floating player, screenshots, home server management, power outage schedules, laptop power saving during outages, phone gestures and a standby screen for Android."
     ]
   },
   "video-glow": {
@@ -133,6 +133,23 @@
       "Tukk — жести телефоном для ліхтарика, тиші та музики",
       "Жести телефоном для щоденних дій",
       "Tukk для Android: струсніть телефон для ліхтарика, переверніть екраном донизу для тиші, постукайте по корпусу для паузи. Без інтернету, акаунтів і збору даних."
+    ]
+  },
+  "klokko": {
+    "en": [
+      "Klokko — a calm standby screen for Android",
+      "A calm screen for your charger",
+      "Klokko for Android: a big clock, widgets, music with lyrics, weather, air raid alerts and outage schedules for Ukraine while the phone charges. Pure black, light on battery."
+    ],
+    "ru": [
+      "Klokko — спокойный экран зарядки для Android",
+      "Спокойный экран для зарядки",
+      "Klokko для Android: большие часы, виджеты, музыка с текстом песни, погода, тревоги и графики отключений света, пока телефон заряжается. Чистый чёрный, бережёт батарею."
+    ],
+    "uk": [
+      "Klokko — спокійний екран зарядки для Android",
+      "Спокійний екран для зарядки",
+      "Klokko для Android: великий годинник, віджети, музика з текстом пісні, погода, тривоги й графіки відключень світла, поки телефон заряджається. Чистий чорний, береже батарею."
     ]
   }
 }
