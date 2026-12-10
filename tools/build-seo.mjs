@@ -95,7 +95,7 @@ const gets={
   leveler:[['Chrome',stores.leveler[0]],['Firefox',stores.leveler[1]]],
   snapt:[['Windows, macOS, Linux','https://github.com/vkardin/snapt/releases/latest'],['Chrome',chrome.snapt],['Firefox',firefox.snapt]],
   'video-drift':[['Chrome',stores['video-drift'][0]],['Firefox',stores['video-drift'][1]]],
-  koly:[['Android','https://github.com/vkardin/koly/releases/download/android-v1.8.1/koly-1.8.1.apk'],['Windows','https://github.com/vkardin/koly/releases/download/desktop-v1.8.1/koly-widget-1.8.1-setup.exe']],
+  koly:[['Android','https://github.com/vkardin/koly/releases/download/android-v1.8.2/koly-1.8.2.apk'],['Windows','https://github.com/vkardin/koly/releases/download/desktop-v1.8.2/koly-widget-1.8.2-setup.exe']],
   blackoutmode:[['Windows','https://github.com/vkardin/blackoutmode/releases/latest']],
   tukk:[['Android','https://github.com/vkardin/tukk/releases/latest']],
   klokko:[['Android','https://github.com/vkardin/klokko/releases/latest']],
