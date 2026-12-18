@@ -130,3 +130,4 @@ body.colour .others h2{padding:0 clamp(20px,4.4vw,64px) 32px;font-size:clamp(32p
   .bands .strip i b{font-size:13px}
 }
 .colour .family-nav-links{align-items:center}.colour .family-nav-links a{display:inline-flex;align-items:center;line-height:1.4;padding-block:0;border:0}
+@media(max-width:560px){.colour .family-nav-links{overflow-x:auto;scrollbar-width:none;min-width:0}}
