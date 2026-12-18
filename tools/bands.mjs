@@ -4,6 +4,11 @@ export const colours={
   'video-glow':['#1a0d2e','#f6ecff'],leveler:['#06281c','#dcfff0'],snapt:['#3b2a8c','#f3f0ff'],'video-drift':['#0b3a3f','#dffbf8'],
   koly:['#121a33','#fff3d6'],porih:['#2463d8','#ffffff'],blackoutmode:['#f6c945','#1c1600'],tukk:['#c93f14','#fff3ec'],klokko:['#000000','#ffffff'],'uni-homebot':['#14264f','#e9f0ff']
 };
+// Product pages: the first screen, one bright band, a quieter band and the dark base.
+export const schemes=Object.fromEntries(Object.entries({
+  'video-glow':['#ff9a5a','#2a0c1c','#35164f','#0f0819'],leveler:['#2be59a','#03180f','#0c3d2b','#04150f'],snapt:['#cfc3ff','#1b1148','#241a5c','#100b26'],
+  'video-drift':['#6fe6d8','#04211f','#12484e','#061a1d'],blackoutmode:['#2a2204','#f6c945','#3a3008','#120f04'],tukk:['#ffcf8c','#2a0d04','#4a1a0a','#170a06'],koly:['#ffc24a','#1d1400','#22305e','#0a0f20'],'uni-homebot':['#8ab4ff','#0a1733','#1d3670','#0a1328']
+}).map(([id,[hi,hiF,alt,dark]])=>[id,{own:colours[id][0],'own-f':colours[id][1],hi,'hi-f':hiF,alt,dark}]));
 export const full=new Set(['video-glow','video-drift','koly','uni-homebot']);
 const copy={
   ru:{

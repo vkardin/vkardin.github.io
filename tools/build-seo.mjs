@@ -6,7 +6,7 @@ import vm from 'node:vm';
 import {fileURLToPath} from 'node:url';
 import {JSDOM} from 'jsdom';
 import sharp from 'sharp';
-import {bands,tiles} from './bands.mjs';
+import {bands,tiles,schemes} from './bands.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = p => fs.readFileSync(path.join(root,p), 'utf8');
 const write = (p,s) => {fs.mkdirSync(path.dirname(path.join(root,p)),{recursive:true});fs.writeFileSync(path.join(root,p),s);};
@@ -106,13 +106,33 @@ const gets={
 const coloured={};for(const [p,name] of Object.entries(names)){coloured[p]=name;if(p==='koly')coloured.porih='Поріг';}
 function colourLook(doc,id,lang) {
   const list=doc.querySelector('[data-bands]');if(list)list.innerHTML=bands(coloured,gets,lang);
-  if(!doc.body.classList.contains('colour')||id==='hub')return;
+  if(id==='hub')return;
+  if(id!=='klokko'){
+    doc.body.classList.add('colour','product');
+    doc.body.setAttribute('style',Object.entries(schemes[id]).map(([k,v])=>`--${k}:${v}`).join(';')+`;--family-accent:${schemes[id].hi}`);
+    const main=doc.querySelector('main'),all=[...doc.querySelectorAll('section, .hero')].filter(e=>!e.matches('.family-section')&&!e.parentElement.closest('section'));
+    if(main?.matches('.doc'))main.classList.add('s-dark');
+    let k=0,last='';
+    for(const el of all){
+      const hero=el.matches('.hero');
+      let scheme=hero?'own':el.matches('#donate,#faq,#feedback')?'dark':el.matches('#install,#download,#status')?(id==='blackoutmode'?'own':'hi'):el.id==='demo'?'own':['hi','alt','dark'][k++%3];
+      if(scheme===last&&scheme==='hi')scheme='alt';last=scheme;
+      el.classList.add('s-'+(doc.querySelector('.hero.small')?'dark':scheme));
+    }
+    const hero=doc.querySelector('.hero:not(.small)');
+    if(hero){
+      const box=hero.querySelector(':scope>.wrap')||hero,h1=box.querySelector(':scope>h1');
+      hero.classList.add(h1?'stacked':'beside');
+      if(h1){const side=doc.createElement('div');side.className='hero-side';for(const e of [...box.children].filter(e=>e.matches('.badge,.lead,.cta,.free')))side.append(e);h1.after(side);}
+    }
+    doc.querySelector('.family-nav').classList.add(hero?'s-own':'s-dark');
+  }
   // One header: the author, the product, its sections and the languages.
   const nav=doc.querySelector('.family-nav-inner'),top=doc.querySelector('header.top'),links=doc.querySelector('.family-nav-links');
-  links.replaceChildren(...top.querySelectorAll('.nav a'));
+  links.replaceChildren(...top.querySelectorAll('nav a:not(.langs a)'));
   const brand=top.querySelector('.brand');brand.classList.add('product-brand');nav.querySelector('.family-brand').after(brand);
   nav.append(top.querySelector('.langs'));top.remove();
-  const more=doc.querySelector('.family-section');
+  const more=doc.querySelector('.family-section');if(!more)return;
   more.className='others';more.innerHTML=`<h2 id="family-title" data-family-word="title"></h2><div class="others-grid">${tiles(coloured,lang,id)}</div>`;
 }
 function familyRows(doc,id) {
@@ -162,9 +182,10 @@ function render(id,lang,kind) {
   const meta=(key,value,property=false)=>{const e=doc.createElement('meta');e.setAttribute(property?'property':'name',key);e.content=value;doc.head.append(e);};
   meta('description',description);meta('og:type','website',true);meta('og:title',title,true);meta('og:description',description,true);meta('og:url',url,true);
   meta('og:locale',{ru:'ru_RU',uk:'uk_UA',en:'en_US'}[lang],true);
-  let image=id==='snapt'?'/snapt/social-preview.png':id==='uni-homebot'?'/uni-homebot/assets/banner.jpg':id==='leveler'?'/leveler/img/og.png':`/media/og/${id}-${lang}.png`;
+  const image=`/media/og/${id}-${lang}.png`;
   meta('og:site_name','vKardin',true);meta('og:image',origin+image,true);meta('og:image:width',String(ogSize(image)[0]),true);meta('og:image:height',String(ogSize(image)[1]),true);meta('og:image:alt',title,true);meta('twitter:card','summary_large_image');meta('twitter:title',title);meta('twitter:description',description);meta('twitter:image',origin+image);
   doc.querySelectorAll('link[rel="apple-touch-icon"]').forEach(e=>e.remove());
+  if(doc.body.classList.contains('product'))for(const f of ['bands','product']){const l=doc.createElement('link');l.rel='stylesheet';l.href=`/${f}.css?v=1`;doc.head.append(l);}
   const touch=doc.createElement('link');touch.rel='apple-touch-icon';touch.href=id==='hub'?'/apple-touch-icon.png':`/family-assets/touch/${id}.png`;doc.head.append(touch);
   const canonical=doc.createElement('link');canonical.rel='canonical';canonical.href=url;doc.head.append(canonical);
   for(const l of [...langs,'x-default']){const e=doc.createElement('link');e.rel='alternate';e.hreflang=l;e.href=origin+pagePath(id,l==='x-default'?'en':l,kind);doc.head.append(e);}
@@ -180,7 +201,7 @@ function render(id,lang,kind) {
     if(el.matches('link[rel="canonical"],link[rel="alternate"][hreflang]'))continue;
     const v=el.getAttribute(attr);if(!v||v.startsWith('#')||/^(?:data:|mailto:|tel:|javascript:)/i.test(v))continue;
     const target=new URL(v,origin+sourcePath);if(target.origin!==origin)continue;
-    if(el.tagName==='SCRIPT'&&attr==='src')target.searchParams.set('v','seo-3');
+    if(el.tagName==='SCRIPT'&&attr==='src')target.searchParams.set('v','seo-4');
     // Localize cross-project navigation, cards and document links.
     const match=target.pathname.match(/^\/(video-glow|leveler|video-drift|snapt|uni-homebot|koly|blackoutmode|tukk|klokko)\/(?:ru\/|uk\/|en\/)?(?:(index|support|privacy)\.html)?$/);
     if(attr==='href'&&el.tagName==='A'&&!el.hreflang) {
@@ -216,7 +237,7 @@ function render(id,lang,kind) {
   });
   if(!doc.querySelector('main')){
     const main=doc.createElement('main');
-    const header=doc.querySelector('header.top');const footer=doc.querySelector('footer');
+    const header=doc.querySelector('header.top')||doc.querySelector('.family-nav');const footer=doc.querySelector('footer');
     if(header&&footer){header.after(main);while(main.nextSibling&&main.nextSibling!==footer)main.append(main.nextSibling);}
     else throw Error('No main landmark: '+url);
   }

@@ -41,3 +41,4 @@ body.colour #status .btn-primary{background:#200c04;border-color:#200c04;color:#
 @media(max-width:960px){.colour .glist{grid-template-columns:repeat(2,minmax(0,1fr))}.colour .hero-text{display:block}.colour .hero-text>*{margin-top:18px!important}}
 @media(max-width:560px){.colour .glist{grid-template-columns:1fr;gap:26px}.colour .glist li{display:grid;grid-template-columns:44px 1fr;gap:14px}.colour .phone{border-radius:28px}.colour .screen{border-radius:22px}.colour .family-nav-links .opt{display:inline}.colour th,.colour td{display:block;padding:0}.colour tbody th{padding-top:18px}.colour td{border:0;padding:4px 0 18px}}
 @media(max-width:560px){.colour .digital{font-size:32px}.colour .night .digital{font-size:54px}.colour .chips{margin-top:2px;gap:4px}.colour .page{padding-block:4% 8%}.product-brand{font-size:18px}.product-brand img{width:26px;height:26px}}
+@media(max-width:560px){body.colour[data-family=klokko] .hero h1{font-size:40px}}
