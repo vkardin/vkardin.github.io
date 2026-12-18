@@ -1,0 +1,43 @@
+/* Klokko in the colour look: true black like the app itself, and its coral. */
+body.colour[data-family=klokko]{--k-bg:#000;--k-line:#2b2b31;--k-muted:#b1aeb8;--side:clamp(20px,4.4vw,64px);background:#000;font-size:18px}
+body.colour[data-family=klokko] .wrap{max-width:none;padding-inline:var(--side)}
+.product-brand{font-family:var(--family-display);color:var(--family-text)!important;font-size:20px}
+.product-brand img{width:30px;height:30px}
+body.colour[data-family=klokko] .hero{padding-block:clamp(28px,4vw,64px) clamp(56px,7vw,100px)}
+.colour .hero .wrap{display:block}
+.colour .hero-text{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:0 60px;align-items:end}
+body.colour[data-family=klokko] .hero h1{grid-column:1;grid-row:1/4;margin:0;max-width:none;font-size:clamp(44px,7.4vw,112px);line-height:.98}
+.colour .hero-text>:not(h1){grid-column:2}
+.colour .status{display:block;border:0;padding:0;margin:0 0 14px;font-size:16px;color:var(--k-coral)}
+.colour .lead{margin:0 0 24px;font-size:clamp(18px,1.5vw,21px);line-height:1.45}
+.colour .meta{margin-top:16px;font-size:15px}
+.colour .btn{min-height:48px;border-radius:8px;font-size:16px}
+.colour .phone{width:min(100%,1020px);border-radius:56px}.colour .screen{border-radius:46px}
+.colour .stage{padding:clamp(40px,5vw,72px) 0 28px}.colour .stage::before{display:none}
+.colour .digital{font-size:clamp(40px,10vw,136px)}.colour .night .digital{font-size:clamp(54px,14vw,190px)}
+.colour .date{font-size:clamp(12px,1.7vw,24px)}.colour .chip{font-size:clamp(10px,1.3vw,18px);border-radius:8px;padding:.4em .7em}
+.colour .try{font-size:16px}.colour .pick{border-radius:8px;font-size:16px;min-height:46px;padding:8px 18px}
+.colour .result{font-size:16px;color:var(--k-muted);text-align:center}
+.colour .block{border:0;padding-block:clamp(60px,7.5vw,112px)}
+body.colour[data-family=klokko] .block h2{font-size:clamp(34px,5vw,74px);line-height:1;margin-bottom:20px;max-width:16ch}
+.colour .sub{font-size:clamp(18px,1.6vw,22px);line-height:1.4;max-width:34em}
+/* Eight pages on coral */
+.colour #pages{background:#ff9e7a;color:#200c04}.colour #pages :is(.sub,p){color:#4a2010}
+.colour .glist{grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px;margin-top:20px}
+.colour .glist li{display:block;padding:0;border:0;border-radius:0;background:none}
+.colour .glist svg{width:44px;height:44px;stroke:#200c04;stroke-width:1.5;margin:0 0 10px -4px}.colour .glist b{font:700 24px/1.2 var(--family-display);letter-spacing:-.025em}.colour .glist p{font-size:17px;line-height:1.4;margin-top:6px}
+/* Small things, as one running text on night violet */
+.colour #features{background:#1c1638}
+.colour .acts{display:block;font:600 clamp(22px,2.3vw,34px)/1.45 var(--family-display);letter-spacing:-.02em}
+.colour .acts li{display:inline;padding:0;border:0;background:none;font-size:inherit}
+.colour .acts li:nth-child(even){color:#a99be8}.colour .acts li:not(:last-child)::after{content:". "}
+.colour .why h3{border:0;padding:0;font-size:24px}.colour .why p{font-size:17px}
+.colour .table{border:0;border-radius:0}.colour th,.colour td{font-size:18px;padding:20px 24px 20px 0}.colour thead{display:none}.colour tbody tr:first-child>*{border-top:0}
+.colour .soon{padding:0;border:0;border-radius:0;background:none;gap:clamp(28px,5vw,80px)}
+.colour #status{background:#ff9e7a;color:#200c04}.colour #status p{color:#4a2010;font-size:18px}.colour #status .soon-mark{width:clamp(96px,15vw,220px);height:auto;filter:none}
+body.colour #status .btn-primary{background:#200c04;border-color:#200c04;color:#fff}body.colour #status .btn-ghost{background:none;border-color:#200c04;color:#200c04}
+.colour .narrow{max-width:none!important}.colour .faq{max-width:900px;border:0;margin-top:12px}.colour .faq summary{font-size:clamp(19px,1.7vw,23px);padding:22px 0}.colour .faq p{font-size:18px;max-width:38em}
+.colour .foot{border:0;font-size:16px;padding-block:28px 40px}
+@media(max-width:960px){.colour .glist{grid-template-columns:repeat(2,minmax(0,1fr))}.colour .hero-text{display:block}.colour .hero-text>*{margin-top:18px!important}}
+@media(max-width:560px){.colour .glist{grid-template-columns:1fr;gap:26px}.colour .glist li{display:grid;grid-template-columns:44px 1fr;gap:14px}.colour .phone{border-radius:28px}.colour .screen{border-radius:22px}.colour .family-nav-links .opt{display:inline}.colour th,.colour td{display:block;padding:0}.colour tbody th{padding-top:18px}.colour td{border:0;padding:4px 0 18px}}
+@media(max-width:560px){.colour .digital{font-size:32px}.colour .night .digital{font-size:54px}.colour .chips{margin-top:2px;gap:4px}.colour .page{padding-block:4% 8%}.product-brand{font-size:18px}.product-brand img{width:26px;height:26px}}

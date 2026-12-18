@@ -6,6 +6,7 @@ import vm from 'node:vm';
 import {fileURLToPath} from 'node:url';
 import {JSDOM} from 'jsdom';
 import sharp from 'sharp';
+import {bands,tiles} from './bands.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = p => fs.readFileSync(path.join(root,p), 'utf8');
 const write = (p,s) => {fs.mkdirSync(path.dirname(path.join(root,p)),{recursive:true});fs.writeFileSync(path.join(root,p),s);};
@@ -101,6 +102,19 @@ const gets={
   klokko:[['Android','https://github.com/vkardin/klokko/releases/latest']],
   'uni-homebot':[['GitHub','https://github.com/vkardin/uni-homebot']]
 };
+// Programs in the colour look, Поріг included: it has no page of its own yet.
+const coloured={};for(const [p,name] of Object.entries(names)){coloured[p]=name;if(p==='koly')coloured.porih='Поріг';}
+function colourLook(doc,id,lang) {
+  const list=doc.querySelector('[data-bands]');if(list)list.innerHTML=bands(coloured,gets,lang);
+  if(!doc.body.classList.contains('colour')||id==='hub')return;
+  // One header: the author, the product, its sections and the languages.
+  const nav=doc.querySelector('.family-nav-inner'),top=doc.querySelector('header.top'),links=doc.querySelector('.family-nav-links');
+  links.replaceChildren(...top.querySelectorAll('.nav a'));
+  const brand=top.querySelector('.brand');brand.classList.add('product-brand');nav.querySelector('.family-brand').after(brand);
+  nav.append(top.querySelector('.langs'));top.remove();
+  const more=doc.querySelector('.family-section');
+  more.className='others';more.innerHTML=`<h2 id="family-title" data-family-word="title"></h2><div class="others-grid">${tiles(coloured,lang,id)}</div>`;
+}
 function familyRows(doc,id) {
   doc.querySelectorAll('.family-grid').forEach(grid=>{
     grid.innerHTML=Object.keys(names).filter(p=>p!==id).map(p=>
@@ -129,7 +143,7 @@ function render(id,lang,kind) {
   const doc=dom.window.document;
   doc.documentElement.lang=lang;doc.documentElement.dataset.staticLang=lang;
   if(lang==='en')doc.documentElement.dataset.localeBase=projectPath(id);
-  familyRows(doc,id);translate(doc,id,lang,kind);familyLinks(doc,lang);
+  familyRows(doc,id);colourLook(doc,id,lang);translate(doc,id,lang,kind);familyLinks(doc,lang);
   if(kind==='index'&&id!=='video-glow'){
     const demo=doc.querySelector(id==='uni-homebot'?'.hero .phone':'.hero .demo, .screen .demo, .demo');
     if(demo)demo.id='demo';

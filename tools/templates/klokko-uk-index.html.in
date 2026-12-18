@@ -8,9 +8,9 @@
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="/klokko/logo.svg" type="image/svg+xml">
 <script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=10">
-<link rel="stylesheet" href="/klokko/style.css?v=1">
+<link rel="stylesheet" href="/klokko/style.css?v=1"><link rel="stylesheet" href="/bands.css?v=1"><link rel="stylesheet" href="/klokko/colour.css?v=1">
 </head>
-<body data-family="klokko" style="--family-accent:#ff9e7a">
+<body class="colour" data-family="klokko" style="--family-accent:#ff9e7a">
 <a class="family-skip" href="#family-content" data-family-word="skip">Перейти до вмісту</a><nav class="family-nav" aria-label="vkardin projects"><div class="family-nav-inner"><a class="family-brand" href="https://vkardin.github.io/"><span class="family-brand-by">by</span><span class="family-brand-name"><span class="family-brand-v">v</span>Kardin</span></a><div class="family-nav-links"><a href="https://vkardin.github.io/video-glow/">Video Glow</a><a href="https://vkardin.github.io/leveler/">Leveler</a><a href="https://vkardin.github.io/snapt/">Snapt</a><a href="https://vkardin.github.io/video-drift/">Video Drift</a><a href="https://vkardin.github.io/koly/">Коли Є</a><a href="https://vkardin.github.io/blackoutmode/">BlackoutMode</a><a href="https://vkardin.github.io/tukk/">Tukk</a><a href="https://vkardin.github.io/klokko/" aria-current="page">Klokko</a><a href="https://vkardin.github.io/klokko/">Klokko</a><a href="https://vkardin.github.io/uni-homebot/">UNI</a></div></div></nav>
 
 <header class="top"><div class="wrap"><a class="brand" href="#family-content"><img src="/klokko/logo.svg" alt="" width="28" height="28">Klokko</a><nav class="nav" aria-label="Klokko"><a class="opt" href="#demo">Спробувати</a><a class="opt" href="#pages">Сторінки</a><a href="#status">Завантажити</a><a class="opt" href="https://github.com/vkardin/klokko">GitHub</a></nav><div class="langs" aria-label="Мова"><a href="../" hreflang="en">EN</a><a href="../ru/" hreflang="ru">RU</a><a href="../uk/" hreflang="uk" aria-current="page">UK</a></div></div></header>
@@ -18,7 +18,7 @@
 <main>
 <section class="hero"><div class="wrap">
  <div class="hero-text">
-  <p class="status"><span class="dot" aria-hidden="true"></span>Вийшла версія 3.0.1. APK можна завантажити на GitHub.</p>
+  <p class="status">Вийшла версія 3.0.1. APK можна завантажити на GitHub.</p>
   <h1>Спокійний екран для зарядки</h1>
   <p class="lead">Поставте телефон на зарядку, і Klokko відкриється поверх екрана блокування: великий годинник, віджети, музика з текстом пісні, погода, а ще тривоги й графіки відключень світла в Україні.</p>
   <div class="cta"><a class="btn btn-primary" href="https://github.com/vkardin/klokko/releases/latest">Завантажити APK</a><a class="btn btn-ghost" href="#pages">Усі сторінки</a></div>
@@ -59,7 +59,7 @@
 <section id="status" class="block"><div class="wrap">
  <div class="soon">
   <svg class="soon-mark" viewBox="0 0 108 108" aria-hidden="true"><rect width="108" height="108" rx="28" fill="#15122a"/><g fill="none" stroke-width="7" stroke-linecap="round"><circle cx="54" cy="54" r="27" stroke="#fff" stroke-opacity=".23"/><path d="M54 27A27 27 0 0 1 77.4 67.5" stroke="#ff9e7a"/><path d="M54 54V39M54 54l12 7" stroke="#f4eeff"/></g></svg>
-  <div><h2>Завантажити Klokko 2.2.1</h2><p>Підписаний APK лежить у GitHub Releases, публікація в Google Play у планах. Android може попередити про застосунок не з магазину: дозвольте встановлення. Якщо перемикач у розділі «Доступ» сірий, відкрийте «Про застосунок» → ⋮ → «Дозволити обмежені налаштування».</p>
+  <div><h2>Завантажити Klokko 3.0.1</h2><p>Підписаний APK лежить у GitHub Releases, публікація в Google Play у планах. Android може попередити про застосунок не з магазину: дозвольте встановлення. Якщо перемикач у розділі «Доступ» сірий, відкрийте «Про застосунок» → ⋮ → «Дозволити обмежені налаштування».</p>
   <div class="cta"><a class="btn btn-primary" href="https://github.com/vkardin/klokko/releases/latest">Завантажити APK</a><a class="btn btn-ghost" href="https://github.com/vkardin/klokko/issues">Запропонувати ідею чи повідомити про помилку</a></div></div>
  </div>
 </div></section>
