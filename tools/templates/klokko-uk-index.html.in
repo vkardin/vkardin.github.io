@@ -18,7 +18,7 @@
 <main>
 <section class="hero"><div class="wrap">
  <div class="hero-text">
-  <p class="status"><span class="dot" aria-hidden="true"></span>Вийшла версія 2.2.1. APK можна завантажити на GitHub.</p>
+  <p class="status"><span class="dot" aria-hidden="true"></span>Вийшла версія 3.0.1. APK можна завантажити на GitHub.</p>
   <h1>Спокійний екран для зарядки</h1>
   <p class="lead">Поставте телефон на зарядку, і Klokko відкриється поверх екрана блокування: великий годинник, віджети, музика з текстом пісні, погода, а ще тривоги й графіки відключень світла в Україні.</p>
   <div class="cta"><a class="btn btn-primary" href="https://github.com/vkardin/klokko/releases/latest">Завантажити APK</a><a class="btn btn-ghost" href="#pages">Усі сторінки</a></div>
