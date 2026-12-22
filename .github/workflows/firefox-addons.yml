@@ -1,0 +1,31 @@
+name: Firefox Add-ons
+
+# Once an hour: a new release of an extension on GitHub goes to Firefox Add-ons for review.
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+    inputs:
+      check:
+        description: "Only sign in and validate the archives, submit nothing"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: firefox-addons
+  cancel-in-progress: false
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      AMO_KEY: ${{ secrets.AMO_KEY }}
+      AMO_SECRET: ${{ secrets.AMO_SECRET }}
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 tools/firefox-addons.py ${{ inputs.check && '--check' || '' }}
