@@ -224,7 +224,6 @@ function setupDemo() {
   const ca = document.getElementById('demoAfter');
   if (!cb || !ca) return;
   const BARS = 64, STEP = 70; // столбиков на экране, мс на столбик
-  const TALK = '#f2c66d', BOOM = '#ff6b6b';
   let seed = 7;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
   // Сцены: [вид, длина в столбиках]
@@ -253,7 +252,8 @@ function setupDemo() {
     const g = c.getContext('2d'), w = c.width, h = c.height;
     g.clearRect(0, 0, w, h);
     const bw = w / BARS, mid = h / 2;
-    const css = getComputedStyle(document.body);
+    const css = getComputedStyle(c);
+    const talk = css.getPropertyValue('--talk'), boom = css.getPropertyValue('--boom');
     g.strokeStyle = css.getPropertyValue('--line'); g.lineWidth = 1;
     g.setLineDash([4, 4]);
     for (const y of [mid - mid * 0.4, mid + mid * 0.4]) { g.beginPath(); g.moveTo(0, y); g.lineTo(w, y); g.stroke(); }
@@ -262,8 +262,7 @@ function setupDemo() {
     for (let i = 0; i <= BARS; i++) {
       const s = stream[(start + i) % stream.length];
       const a = map(s.v) * (mid - 2);
-      const light = getComputedStyle(document.documentElement).colorScheme === 'light';
-      g.fillStyle = s.loud ? (light ? '#c3444e' : BOOM) : (light ? '#a77616' : TALK);
+      g.fillStyle = s.loud ? boom : talk;
       const x = (i - frac) * bw;
       g.beginPath();
       g.roundRect ? g.roundRect(x + bw * 0.18, mid - a, bw * 0.64, a * 2, bw * 0.3) : g.rect(x + bw * 0.18, mid - a, bw * 0.64, a * 2);

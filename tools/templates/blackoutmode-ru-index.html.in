@@ -45,7 +45,7 @@
 
 <section class="block"><div class="wrap split">
  <div><h2>Одно окно, где всё видно</h2><p class="sub">Расход, оставшееся время, батарея и павербанк, отключения на сегодня и профиль. Мини-панель у трея показывает то же самое коротко.</p><ul class="ticks"><li>Виджет в углу экрана, пока нет света</li><li>График расхода и история отключений</li><li>Кнопка, которая замеряет, сколько даёт экономия на вашем ноутбуке</li><li>Светлая и тёмная тема, три языка</li></ul></div>
- <figure class="shot"><img src="/blackoutmode/img/overview-ru.webp" width="960" height="600" loading="lazy" alt="Окно BlackoutMode: расход, оставшееся время, батарея и павербанк, график отключений на сегодня"></figure>
+ <figure class="shot"><img src="/blackoutmode/img/overview-ru.webp?v=2" width="960" height="640" loading="lazy" alt="Окно BlackoutMode: расход, оставшееся время, батарея и павербанк, график отключений на сегодня"></figure>
 </div></section>
 
 <section class="block"><div class="wrap">

@@ -87,11 +87,11 @@
     document.getElementById('hero-dl-label').textContent = text.download(names[os]);
   }
 
-  // The newest published release, prereleases included.
-  fetch('https://api.github.com/repos/vkardin/snapt/releases?per_page=5')
+  // The newest published release of the program, prereleases included. The extension has its own releases (extension-v…).
+  fetch('https://api.github.com/repos/vkardin/snapt/releases?per_page=30')
     .then(r => r.ok ? r.json() : Promise.reject(r.status))
     .then(list => {
-      const rel = list.find(r => !r.draft);
+      const rel = list.find(r => !r.draft && /^v\d/.test(r.tag_name));
       if (!rel) return;
       const find = re => rel.assets.find(a => new RegExp(re).test(a.name));
       document.querySelectorAll('a[data-asset]').forEach(a => {

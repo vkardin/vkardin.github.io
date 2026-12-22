@@ -45,7 +45,7 @@
 
 <section class="block"><div class="wrap split">
  <div><h2>One window where everything is visible</h2><p class="sub">Draw, time left, battery and power bank, today&#x27;s outages and the profile. The small panel by the tray shows the same in brief.</p><ul class="ticks"><li>A widget in the corner of the screen while the power is out</li><li>A chart of the draw and the history of outages</li><li>A button that measures what the saving gives on your laptop</li><li>Light and dark theme, three languages</li></ul></div>
- <figure class="shot"><img src="/blackoutmode/img/overview-en.webp" width="960" height="600" loading="lazy" alt="BlackoutMode window: draw, time left, battery and power bank, today&#x27;s outage schedule"></figure>
+ <figure class="shot"><img src="/blackoutmode/img/overview-en.webp?v=2" width="960" height="640" loading="lazy" alt="BlackoutMode window: draw, time left, battery and power bank, today&#x27;s outage schedule"></figure>
 </div></section>
 
 <section class="block"><div class="wrap">

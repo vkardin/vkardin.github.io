@@ -43,7 +43,7 @@
             <div class="demo-h"><b data-i18n="demo_after"></b><small data-i18n="demo_after_d"></small></div>
             <canvas id="demoAfter"></canvas>
           </div>
-          <div class="demo-legend"><span><i style="background:#f2c66d"></i><span data-i18n="demo_talk"></span></span><span><i style="background:#ff6b6b"></i><span data-i18n="demo_boom"></span></span></div>
+          <div class="demo-legend"><span><i style="--c:var(--talk)"></i><span data-i18n="demo_talk"></span></span><span><i style="--c:var(--boom)"></i><span data-i18n="demo_boom"></span></span></div>
         </div>
       </div>
     </section>

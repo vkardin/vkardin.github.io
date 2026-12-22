@@ -6,7 +6,7 @@ import vm from 'node:vm';
 import {fileURLToPath} from 'node:url';
 import {JSDOM} from 'jsdom';
 import sharp from 'sharp';
-import {bands,tiles,schemes} from './bands.mjs';
+import {bands,shelf,tiles,schemes} from './bands.mjs';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const read = p => fs.readFileSync(path.join(root,p), 'utf8');
 const write = (p,s) => {fs.mkdirSync(path.dirname(path.join(root,p)),{recursive:true});fs.writeFileSync(path.join(root,p),s);};
@@ -104,7 +104,7 @@ const gets={
   'uni-homebot':[['GitHub','https://github.com/vkardin/uni-homebot']]
 };
 function colourLook(doc,id,lang) {
-  const list=doc.querySelector('[data-bands]');if(list)list.innerHTML=bands(names,gets,lang);
+  const list=doc.querySelector('[data-bands]');if(list){list.innerHTML=bands(names,gets,lang);doc.querySelector('.hub-top').insertAdjacentHTML('beforeend',shelf(names,lang));}
   if(id==='hub')return;
   if(id!=='klokko'){
     doc.body.classList.add('colour','product');
@@ -176,7 +176,7 @@ function render(id,lang,kind) {
     {ru:`Поддержка ${brand}: ответы на вопросы, помощь с настройкой, сообщения об ошибках и предложения по улучшению.`,uk:`Підтримка ${brand}: відповіді на запитання, допомога з налаштуванням, повідомлення про помилки й пропозиції.`,en:`${brand} support: answers, setup help, bug reports and suggestions for improvements.`}[lang]:
     {ru:`Политика конфиденциальности ${brand}: обработка данных, локальное хранение и контакты автора.`,uk:`Політика конфіденційності ${brand}: обробка даних, локальне зберігання й контакти автора.`,en:`${brand} privacy policy: data processing, local storage and author contact information.`}[lang];
   doc.title=title;
-  const heading=doc.querySelector('h1');if(kind==='index'){heading.textContent=h1;heading.removeAttribute('data-i18n');}
+  const heading=doc.querySelector('h1');if(kind==='index'){heading.textContent=h1;heading.removeAttribute('data-i18n');if(id==='hub')heading.innerHTML=heading.innerHTML.replace('. ','. <br>');}
   doc.querySelectorAll('meta[name="description"],meta[property^="og:"],meta[name^="twitter:"],link[rel="canonical"],link[rel="alternate"][hreflang],script[type="application/ld+json"]').forEach(e=>e.remove());
   const meta=(key,value,property=false)=>{const e=doc.createElement('meta');e.setAttribute(property?'property':'name',key);e.content=value;doc.head.append(e);};
   meta('description',description);meta('og:type','website',true);meta('og:title',title,true);meta('og:description',description,true);meta('og:url',url,true);
@@ -184,7 +184,7 @@ function render(id,lang,kind) {
   const image=`/media/og/${id}-${lang}.png`;
   meta('og:site_name','vKardin',true);meta('og:image',origin+image,true);meta('og:image:width',String(ogSize(image)[0]),true);meta('og:image:height',String(ogSize(image)[1]),true);meta('og:image:alt',title,true);meta('twitter:card','summary_large_image');meta('twitter:title',title);meta('twitter:description',description);meta('twitter:image',origin+image);
   doc.querySelectorAll('link[rel="apple-touch-icon"]').forEach(e=>e.remove());
-  if(doc.body.classList.contains('product'))for(const f of ['bands','product']){const l=doc.createElement('link');l.rel='stylesheet';l.href=`/${f}.css?v=1`;doc.head.append(l);}
+  if(doc.body.classList.contains('product'))for(const f of ['bands','product']){const l=doc.createElement('link');l.rel='stylesheet';l.href=`/${f}.css?v=2`;doc.head.append(l);}
   const touch=doc.createElement('link');touch.rel='apple-touch-icon';touch.href=id==='hub'?'/apple-touch-icon.png':`/family-assets/touch/${id}.png`;doc.head.append(touch);
   const canonical=doc.createElement('link');canonical.rel='canonical';canonical.href=url;doc.head.append(canonical);
   for(const l of [...langs,'x-default']){const e=doc.createElement('link');e.rel='alternate';e.hreflang=l;e.href=origin+pagePath(id,l==='x-default'?'en':l,kind);doc.head.append(e);}
@@ -200,7 +200,7 @@ function render(id,lang,kind) {
     if(el.matches('link[rel="canonical"],link[rel="alternate"][hreflang]'))continue;
     const v=el.getAttribute(attr);if(!v||v.startsWith('#')||/^(?:data:|mailto:|tel:|javascript:)/i.test(v))continue;
     const target=new URL(v,origin+sourcePath);if(target.origin!==origin)continue;
-    if(el.tagName==='SCRIPT'&&attr==='src')target.searchParams.set('v','seo-4');
+    if(el.tagName==='SCRIPT'&&attr==='src')target.searchParams.set('v','seo-5');
     // Localize cross-project navigation, cards and document links.
     const match=target.pathname.match(/^\/(video-glow|leveler|video-drift|snapt|uni-homebot|koly|porih|blackoutmode|tukk|klokko)\/(?:ru\/|uk\/|en\/)?(?:(index|support|privacy)\.html)?$/);
     if(attr==='href'&&el.tagName==='A'&&!el.hreflang) {
@@ -214,9 +214,9 @@ function render(id,lang,kind) {
   if(wallets){
     const row=doc.createElement('p');row.className='kofi-row';
     const a=doc.createElement('a');a.className='kofi';a.href='https://ko-fi.com/vkardin';a.target='_blank';a.rel='noopener';
-    a.textContent={en:'Donate by card on Ko-fi ↗',ru:'Поддержать картой через Ko-fi ↗',uk:'Підтримати карткою через Ko-fi ↗'}[lang];
+    a.textContent={en:'Donate by card on Ko-fi',ru:'Поддержать картой через Ko-fi',uk:'Підтримати карткою через Ko-fi'}[lang];
     const d=doc.createElement('a');d.className='kofi kofi-alt';d.href='https://donatello.to/vkardin';d.target='_blank';d.rel='noopener';
-    d.textContent={en:'Donate via Donatello ↗',ru:'Поддержать через Donatello ↗',uk:'Підтримати через Donatello ↗'}[lang];
+    d.textContent={en:'Donate via Donatello',ru:'Поддержать через Donatello',uk:'Підтримати через Donatello'}[lang];
     row.append(a,' ',d);wallets.before(row);
   }
   // Remove the old automatic language redirect; URLs select the language.
