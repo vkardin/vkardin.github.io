@@ -142,18 +142,18 @@
    "fg": "#ffffff",
    "hi": "#ffffff",
    "hif": "#0d2f70",
-   "site": false,
+   "site": true,
    "tag": {
     "en": "A courier’s route right to the door, with the intercom code",
     "ru": "Маршрут курьера до самой двери, с кодом домофона",
     "uk": "Маршрут кур’єра до самих дверей, з кодом домофона"
    },
    "runs": {
-    "en": "Android, first version on its way",
-    "ru": "Android, первая версия на подходе",
-    "uk": "Android, перша версія на підході"
+    "en": "Android 8 and newer",
+    "ru": "Android 8 и новее",
+    "uk": "Android 8 і новіші"
    },
-   "buttons": []
+   "buttons": [["download", "https://github.com/vkardin/porih/releases/latest"], ["site", ""]]
   },
   "blackoutmode": {
    "name": "BlackoutMode",

@@ -9,6 +9,7 @@ Canonical source for https://vkardin.github.io/ and the product websites:
 - `/uni-homebot/`
 - `/blackoutmode/` (including `/ru/` and `/uk/`)
 - `/tukk/` (including `/ru/` and `/uk/`)
+- `/porih/` (including `/ru/` and `/uk/`)
 - `/klokko/` (including `/ru/` and `/uk/`)
 
 `/koly/` is published from the `koly` repository (`web/` plus the schedule data on its

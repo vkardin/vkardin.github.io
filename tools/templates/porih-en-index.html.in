@@ -1,0 +1,84 @@
+<!doctype html>
+<html data-theme="dark" data-site-project="porih" lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Поріг (Porih) — a courier’s route right to the door</title>
+<meta name="description" content="Porih for Android: addresses from a list or a share, the order of stops along the streets, navigation, the door code in large digits, and whether the power will be on when you arrive.">
+<meta name="theme-color" content="#2463d8">
+<link rel="icon" href="/porih/logo.svg" type="image/svg+xml">
+<script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=10">
+<link rel="stylesheet" href="/porih/style.css?v=1">
+</head>
+<body data-family="porih" style="--family-accent:#7fb0ff">
+<a class="family-skip" href="#family-content" data-family-word="skip">Skip to content</a><nav class="family-nav" aria-label="vkardin projects"><div class="family-nav-inner"><a class="family-brand" href="https://vkardin.github.io/"><span class="family-brand-by">by</span><span class="family-brand-name"><span class="family-brand-v">v</span>Kardin</span></a><div class="family-nav-links"></div></div></nav>
+
+<header class="top"><div class="wrap"><a class="brand" href="#family-content"><img src="/porih/logo.svg" alt="" width="28" height="28">Поріг</a><nav class="nav" aria-label="Поріг"><a class="opt" href="#demo">Try it</a><a class="opt" href="#features">Features</a><a href="#status">Download</a><a class="opt" href="https://github.com/vkardin/porih">GitHub</a></nav><div class="langs" aria-label="Language"><a href="/porih/" hreflang="en" aria-current="page">EN</a><a href="/porih/ru/" hreflang="ru">RU</a><a href="/porih/uk/" hreflang="uk">UK</a></div></div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+ <div class="hero-text">
+  <p class="status">The first Android version is on GitHub.</p>
+  <h1>A courier’s route right to the door</h1>
+  <p class="lead">Paste a list of addresses from a chat. Porih puts them in order, leads you along the streets and shows the door code once you are at the entrance. It also tells whether there will be power.</p>
+  <div class="cta"><a class="btn btn-primary" href="https://github.com/vkardin/porih/releases/latest">Download the APK</a><a class="btn btn-ghost" href="#features">What it does</a></div>
+  <p class="meta">Android 8.0 and newer. No ads, no accounts. Works in Ukraine.</p>
+ </div>
+ <div class="demo" data-step="ride">
+  <div class="stage" role="group" aria-label="Porih demo: a phone with a courier’s route">
+   <div class="phone"><div class="screen">
+    <div class="map" aria-hidden="true"><svg viewBox="0 0 320 380" preserveAspectRatio="xMidYMid slice"><g class="blocks"><path d="M-20 90h78v80h-78zM98 90h56v66H98zM174 80h38v76h-38zM252 70h80v86h-80zM-20 190h78v70h-78zM98 196h114v64H98zM252 196h80v64h-80zM-20 280h78v90h-78zM98 280h114v90H98zM252 280h80v90h-80z"/></g><path class="way rest" d="M232 176V270H78V380"/><path class="way" d="M78 60V176H232"/><circle class="stop" cx="78" cy="270" r="15"/><text x="78" y="275">2</text><circle class="stop off" cx="232" cy="176" r="17"/><text x="232" y="181">1</text><circle class="me" r="11"/></svg></div>
+    <div class="turn"><svg class="is ride" viewBox="0 0 24 24"><path d="M10 19V11a3 3 0 0 1 3-3h6m-4-4 4 4-4 4"/></svg><svg class="is here" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.5"/></svg><svg class="is next-one" viewBox="0 0 24 24"><path d="M14 19V11a3 3 0 0 0-3-3H5m4-4L5 8l4 4"/></svg><span><b class="is ride">140 m right</b><b class="is here">You are here</b><b class="is next-one">90 m left</b><span class="is ride">1.2 km · 6 min</span><span class="is here">проспект Миру, 50</span><span class="is next-one">2.1 km · 10 min</span></span></div>
+    <div class="card"><div class="next">
+     <div class="is ride"><small>Next</small><strong lang="uk">проспект Миру, 50</strong><small>1.2 km · at 14:05</small><p class="off">no power until 16:00</p><p>The lift and the intercom may not work.</p></div>
+     <div class="is here"><small>You are here</small><strong lang="uk">проспект Миру, 50</strong><span class="code">45К1234</span><p>entrance 3 · flat 41</p></div>
+     <div class="is next-one"><small>Next</small><strong lang="uk">вулиця Соборності, 24</strong><small>2.1 km · at 14:21</small><p>power on until 20:00</p><p>entrance 1 · floor 5</p></div>
+    </div><div class="dock"><button type="button">Delivered</button></div></div>
+   </div></div>
+  </div>
+  <p class="try" id="try-label">See how a delivery goes</p>
+  <div class="picks" role="group" aria-labelledby="try-label"><button type="button" class="pick" data-step="ride" aria-pressed="true">On the way</button><button type="button" class="pick" data-step="here" aria-pressed="false">At the door</button><button type="button" class="pick" data-step="next" aria-pressed="false">Next one</button></div>
+ </div>
+</div></section>
+
+<section id="features" class="block"><div class="wrap">
+ <h2>From a list in a chat to the door</h2><p class="sub">Everything a courier does between two doors, on one screen.</p>
+ <ul class="glist"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><path d="M12 6.5v6M9 9.5h6"/></svg><div><b>Addresses as they come</b><p>Search, a list from a chat, or a share from a delivery app. Entrance, floor, flat, code and phone are picked out of the text.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg><div><b>A shorter order</b><p>One button arranges the stops by the streets, not by straight lines. You can change the order by hand.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20V11a3 3 0 0 1 3-3h6m-4-4 4 4-4 4"/></svg><div><b>Navigation to the door</b><p>On foot, by bike or by car. Turns in large letters, with a short buzz before each.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v14M4 20h16M14 12v1"/></svg><div><b>Doors remembered</b><p>The code and the note for a building are kept and filled in next time.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-.8.7-1 1.300-1 2H9c0-.7-.2-1.300-1-2z"/></svg><div><b>Power on arrival</b><p>With the schedules of Koly Ye, each address shows whether the lift and the intercom will work.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 17h4"/></svg><div><b>One hand</b><p>Every button is at the bottom of the screen. A wrong tap can be undone.</p></div></li></ul>
+</div></section>
+
+<section class="block"><div class="wrap split">
+ <div><h2>Reads what people write</h2><p class="sub">Porih searches in your town and does not take another one for it.</p></div>
+ <ul class="acts"><li>ул. Мира 50</li><li>пр. Металургів 21, під’їзд 2</li><li>Героїв АТО 81а</li><li>мкрн Ювілейний 12</li><li>3 подъезд 5 этаж 41 кв</li><li>Соборності 24, код 45К1234</li><li>a point from Google Maps</li></ul>
+</div></section>
+
+<section class="block"><div class="wrap">
+ <h2>On the road</h2>
+ <div class="whys"><div class="why"><h3>Without a connection</h3><p>Streets, buildings and schedules you have opened stay on the phone.</p></div><div class="why"><h3>A time for every stop</h3><p>When you reach each door and when you finish, handover minutes included.</p></div><div class="why"><h3>Call the customer</h3><p>If there was a number in the text, it is one button away.</p></div><div class="why"><h3>Updates itself</h3><p>A new version installs right from the app.</p></div></div>
+</div></section>
+
+<section id="privacy" class="block"><div class="wrap">
+ <h2>Asks only for what it needs</h2>
+ <div class="table"><table><thead><tr><th scope="col">Permission</th><th scope="col">Why</th></tr></thead><tbody><tr><th scope="row">Location</th><td>To lead you along the route. Your location is not sent anywhere.</td></tr><tr><th scope="row">Internet</th><td>The map, buildings, streets and power schedules.</td></tr><tr><th scope="row">Installing apps, optional</th><td>Only to update Porih itself.</td></tr></tbody></table></div>
+</div></section>
+
+<section id="status" class="block"><div class="wrap">
+ <div class="soon">
+  <svg class="soon-mark" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 34V15a6 6 0 0 1 6-6h8a6 6 0 0 1 6 6v19" fill="none" stroke="#2463d8" stroke-width="5" stroke-linecap="round"/><rect x="4" y="35" width="40" height="6" rx="3" fill="#ffc94d"/></svg>
+  <div><h2>Download Porih</h2><p>The signed APK is in GitHub Releases. Android may warn about an app from outside the store: allow the installation.</p>
+  <div class="cta"><a class="btn btn-primary" href="https://github.com/vkardin/porih/releases/latest">Download the APK</a><a class="btn btn-ghost" href="https://github.com/vkardin/porih/issues">Suggest an idea or report a bug</a></div></div>
+ </div>
+</div></section>
+
+<section id="faq" class="block"><div class="wrap narrow">
+ <h2>Questions</h2>
+ <div class="faq"><details><summary>Which towns does it work in?</summary><p>Government-controlled Ukraine, wherever OpenStreetMap knows the streets and buildings. Power schedules are there where the operator publishes them.</p></details><details><summary>Why is my building missing?</summary><p>It may not be in OpenStreetMap. Porih then places the stop by the neighbouring number and says so, or you can press and hold the building on the map.</p></details><details><summary>Does it know one-way streets?</summary><p>Not yet: the open data Porih uses has no driving directions. When driving, follow the signs.</p></details><details><summary>Where do addresses and codes go?</summary><p>Nowhere. The route, codes and notes stay on your phone.</p></details></div>
+</div></section>
+
+<section class="family-section" id="more" aria-labelledby="family-title"></section>
+</main>
+
+<footer class="foot"><div class="wrap"><span>© 2026 Поріг</span><a href="https://github.com/vkardin/porih">GitHub</a><a href="https://github.com/vkardin/porih/issues">Report a bug</a><a href="https://vkardin.github.io/">All projects</a></div></footer>
+<script src="/porih/app.js?v=1"></script>
+<script src="/family.js?v=10"></script>
+</body>
+</html>

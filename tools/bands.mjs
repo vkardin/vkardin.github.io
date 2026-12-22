@@ -7,24 +7,24 @@ export const colours={
 // Product pages: the first screen, one bright band, a quieter band and the dark base.
 export const schemes=Object.fromEntries(Object.entries({
   'video-glow':['#ff9a5a','#2a0c1c','#35164f','#0f0819'],leveler:['#2be59a','#03180f','#0c3d2b','#04150f'],snapt:['#cfc3ff','#1b1148','#241a5c','#100b26'],
-  'video-drift':['#6fe6d8','#04211f','#12484e','#061a1d'],blackoutmode:['#2a2204','#f6c945','#3a3008','#120f04'],tukk:['#ffcf8c','#2a0d04','#4a1a0a','#170a06'],koly:['#ffc24a','#1d1400','#22305e','#0a0f20'],'uni-homebot':['#8ab4ff','#0a1733','#1d3670','#0a1328']
+  'video-drift':['#6fe6d8','#04211f','#12484e','#061a1d'],blackoutmode:['#2a2204','#f6c945','#3a3008','#120f04'],porih:['#ffffff','#0d2f70','#163a80','#081630'],tukk:['#ffcf8c','#2a0d04','#4a1a0a','#170a06'],koly:['#ffc24a','#1d1400','#22305e','#0a0f20'],'uni-homebot':['#8ab4ff','#0a1733','#1d3670','#0a1328']
 }).map(([id,[hi,hiF,alt,dark]])=>[id,{own:colours[id][0],'own-f':colours[id][1],hi,'hi-f':hiF,alt,dark}]));
 export const full=new Set(['video-glow','video-drift','koly','uni-homebot']);
 const copy={
   ru:{
     'video-glow':'Мягкий свет вокруг видео в цвет кадра',leveler:'Диалоги слышно, взрывы не оглушают',snapt:'Скриншот одной клавишей, стрелки сразу поверх','video-drift':'Видео в окошке поверх всего остального',
     koly:'Когда выключат и когда включат свет',porih:'Маршрут курьера до самой двери, с кодом домофона',blackoutmode:'Ноутбук доживает до конца отключения',tukk:'Встряхнул телефон, загорелся фонарик',klokko:'Спокойные часы, пока телефон заряжается','uni-homebot':'Домашний сервер отвечает в Telegram',
-    soon:'Первая версия для Android на подходе',code:'Код на GitHub',before:'было',after:'стало',until:'до включения света',h:'ч',m:'мин',left:'3 ч 40 мин',leftSub:'хватит ноутбуку',door:'подъезд 2, этаж 5',lightOn:'свет будет',stop:'Вы на месте',
+    before:'было',after:'стало',until:'до включения света',h:'ч',m:'мин',left:'3 ч 40 мин',leftSub:'хватит ноутбуку',door:'подъезд 2, этаж 5',lightOn:'свет будет',stop:'Вы на месте',
     q1:'как там сервер?',a1:'Всё работает. Диск занят на 61%, температура 47°',q2:'поставь Jellyfin',noteGlow:'цвет берётся из кадра',noteTukk:'нажмите на телефон',noteKlokko:'сейчас у вас столько',torch:'Включить или выключить фонарик'},
   uk:{
     'video-glow':'М’яке світло навколо відео в колір кадру',leveler:'Діалоги чути, вибухи не глушать',snapt:'Скриншот однією клавішею, стрілки одразу поверх','video-drift':'Відео у віконці поверх усього іншого',
     koly:'Коли вимкнуть і коли ввімкнуть світло',porih:'Маршрут кур’єра до самих дверей, з кодом домофона',blackoutmode:'Ноутбук доживає до кінця відключення',tukk:'Струснув телефон, засвітився ліхтарик',klokko:'Спокійний годинник, поки телефон заряджається','uni-homebot':'Домашній сервер відповідає в Telegram',
-    soon:'Перша версія для Android на підході',code:'Код на GitHub',before:'було',after:'стало',until:'до ввімкнення світла',h:'год',m:'хв',left:'3 год 40 хв',leftSub:'вистачить ноутбуку',door:'під’їзд 2, поверх 5',lightOn:'світло буде',stop:'Ви на місці',
+    before:'було',after:'стало',until:'до ввімкнення світла',h:'год',m:'хв',left:'3 год 40 хв',leftSub:'вистачить ноутбуку',door:'під’їзд 2, поверх 5',lightOn:'світло буде',stop:'Ви на місці',
     q1:'як там сервер?',a1:'Усе працює. Диск зайнято на 61%, температура 47°',q2:'постав Jellyfin',noteGlow:'колір береться з кадру',noteTukk:'натисніть на телефон',noteKlokko:'зараз у вас стільки',torch:'Увімкнути або вимкнути ліхтарик'},
   en:{
     'video-glow':'Soft light around the video, in the colours of the picture',leveler:'You hear the dialogue, explosions don’t blast',snapt:'A screenshot in one key, arrows right on top','video-drift':'Video in a small window above everything else',
     koly:'When the power goes off, and when it is back',porih:'A courier’s route right to the door, with the intercom code',blackoutmode:'Your laptop lasts until the power is back',tukk:'Shake the phone, the flashlight is on',klokko:'A calm clock while your phone charges','uni-homebot':'Your home server answers in Telegram',
-    soon:'The first Android version is on its way',code:'Code on GitHub',before:'before',after:'after',until:'until the power is back',h:'h',m:'min',left:'3 h 40 min',leftSub:'left on the laptop',door:'entrance 2, floor 5',lightOn:'power on',stop:'You are here',
+    before:'before',after:'after',until:'until the power is back',h:'h',m:'min',left:'3 h 40 min',leftSub:'left on the laptop',door:'entrance 2, floor 5',lightOn:'power on',stop:'You are here',
     q1:'how is the server?',a1:'All good. The disk is 61% full, 47° inside',q2:'install Jellyfin',noteGlow:'the colour comes from the frame',noteTukk:'tap the phone',noteKlokko:'your time right now',torch:'Turn the flashlight on or off'}
 };
 let n=0;
@@ -44,13 +44,13 @@ const demos={
   klokko:t=>`<div class="d-clk"><svg viewBox="0 0 200 200" fill="currentColor">${ticks}<g stroke="currentColor" stroke-linecap="round"><path data-hand="h" d="M100 100V52" stroke-width="7" transform="rotate(1 100 100)"/><path data-hand="m" d="M100 100V28" stroke-width="4.5" transform="rotate(54 100 100)"/></g><path data-hand="s" d="M100 116V24" stroke="#ff7a4d" stroke-width="2.5" stroke-linecap="round" transform="rotate(212 100 100)"/><circle cx="100" cy="100" r="5" fill="#ff7a4d"/></svg></div><span class="scribble" data-live hidden>${t.noteKlokko}</span>`,
   'uni-homebot':t=>`<div class="d-uni"><p class="me">${t.q1}</p><p>${t.a1}</p><p class="me">${t.q2}</p></div>`
 };
-const site=(id,lang)=>id==='porih'?'https://github.com/vkardin/porih':`https://vkardin.github.io/${id}/`;
+const site=(id,lang)=>`https://vkardin.github.io/${id}/`;
 export function bands(names,gets,lang){
   const t=copy[lang];let side=0;
   const one=id=>{
     const [bg,fg]=colours[id],wide=full.has(id),flip=wide&&side++%2;
-    const links=id==='porih'?`<a href="https://github.com/vkardin/porih" rel="noopener">${t.code}</a>`:gets[id].map(([label,href])=>`<a href="${href}" rel="noopener">${label}</a>`).join('');
-    return `<article class="band${wide?' wide':''}${flip?' flip':''}" id="${id}" style="--bg:${bg};--fg:${fg}"><div class="band-text"><h2><a href="${site(id,lang)}">${names[id]}</a></h2><p>${t[id]}</p>${id==='porih'?`<p class="soon-note">${t.soon}</p>`:''}<div class="band-links">${links}</div></div><div class="band-demo demo-${id}">${demos[id](t)}</div></article>`;
+    const links=gets[id].map(([label,href])=>`<a href="${href}" rel="noopener">${label}</a>`).join('');
+    return `<article class="band${wide?' wide':''}${flip?' flip':''}" id="${id}" style="--bg:${bg};--fg:${fg}"><div class="band-text"><h2><a href="${site(id,lang)}">${names[id]}</a></h2><p>${t[id]}</p><div class="band-links">${links}</div></div><div class="band-demo demo-${id}">${demos[id](t)}</div></article>`;
   };
   return Object.keys(names).map(one).join('\n');
 }
