@@ -23,6 +23,12 @@ publish website changes here.
 
 Serve locally with `python3 -m http.server 8000` from this directory. Check product pages, language versions, demos, support/privacy pages and shared previews before deploying.
 
+## README pages of the repositories
+
+`tools/readme/build.py` keeps the README of every repository in the look of the site: header, buttons,
+order of sections, support, and the tiles of the other programs. Names, colours and links are in
+`tools/readme/programs.json`; the images go to `vkardin/vkardin/assets/readme`.
+
 ## Localized pages and SEO
 
 Every landing page and the extension support/privacy pages have a static HTML
