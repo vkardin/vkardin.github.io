@@ -10,7 +10,7 @@ export const schemes=Object.fromEntries(Object.entries({
   'video-drift':['#6fe6d8','#04211f','#12484e','#061a1d'],blackoutmode:['#2a2204','#f6c945','#3a3008','#120f04'],porih:['#ffffff','#0d2f70','#163a80','#081630'],tukk:['#ffcf8c','#2a0d04','#4a1a0a','#170a06'],koly:['#ffc24a','#1d1400','#22305e','#0a0f20'],'uni-homebot':['#8ab4ff','#0a1733','#1d3670','#0a1328']
 }).map(([id,[hi,hiF,alt,dark]])=>[id,{own:colours[id][0],'own-f':colours[id][1],hi,'hi-f':hiF,alt,dark}]));
 export const full=new Set(['video-glow','video-drift','koly','uni-homebot']);
-const copy={
+export const copy={
   ru:{
     levelName:'Выровнять звук',now:'время',untilOff:'до отключения',on:'Свет есть',off:'Света нет',sample:'пример графика',noteKoly:'подвиньте время',noteSnapt:'выделите что-нибудь мышкой',noteDrift:'окошко можно двигать',play:'Запустить видео',save:'Режим «Без света»',back:'Свет дадут 19:00',jump:'Все программы',
     'video-glow':'Мягкий свет вокруг видео в цвет кадра',leveler:'Диалоги слышно, взрывы не оглушают',snapt:'Скриншот одной клавишей, стрелки сразу поверх','video-drift':'Видео в окошке поверх всего остального',
@@ -41,7 +41,7 @@ const rnd=i=>Math.abs(Math.sin(i*12.9898)*43758.5453)%1;
 const loud=Array.from({length:60},(_,i)=>(i>33&&i<44)?.72+rnd(i)*.28:i%9===8?.03:.08+rnd(i)*.16);
 const levels=()=>`<svg class="wave" viewBox="0 0 480 120" preserveAspectRatio="none" aria-hidden="true">${['raw','even'].map(c=>`<g class="${c}">${loud.map((v,i)=>`<rect x="${i*8+1.5}" y="0" width="5" height="120" data-v="${v.toFixed(3)}" style="transform:scaleY(${(c==='raw'?v:v*.35+.65*(v<.05?v:.4+(v-.25)*.22)).toFixed(3)})"/>`).join('')}</g>`).join('')}</svg>`;
 const ticks=Array.from({length:60},(_,i)=>`<rect x="99" y="${i%5?10:8}" width="2" height="${i%5?6:13}" rx="1" opacity="${i%5?.4:1}" transform="rotate(${i*6} 100 100)"/>`).join('');
-const demos={
+export const demos={
   'video-glow':t=>`<div class="d-glow"><div class="halo">${scene()}</div><div class="vid">${scene()}<button type="button" class="play" aria-pressed="false" aria-label="${t.play}"></button></div></div><span class="scribble">${t.noteGlow}</span>`,
   leveler:t=>`<div class="d-lev"><p><label for="even">${t.levelName}</label><output for="even">65%</output></p>${levels()}<input id="even" type="range" min="0" max="100" value="65"></div>`,
   snapt:t=>`<div class="d-snap">${city()}<div class="sel"><b>640 × 360</b><svg viewBox="0 0 160 90" preserveAspectRatio="none"><path vector-effect="non-scaling-stroke" d="M24 72C60 66 92 50 122 24M104 22l20 2-4 20"/></svg></div></div><span class="scribble mouse">${t.noteSnapt}</span>`,

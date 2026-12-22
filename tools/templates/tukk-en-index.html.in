@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tukk — phone gestures for the flashlight, silence and music</title>
-<meta name="description" content="Tukk for Android: shake the phone for the flashlight, flip it face down for silence, tap the back to pause music. No internet access, no accounts, no data collection.">
+<meta name="description" content="Tukk for Android: shake the phone for the flashlight, flip it face down for silence, tap the back to pause music. No accounts, no data collection.">
 <meta name="theme-color" content="#1b1d21">
 <link rel="icon" href="/tukk/logo.svg" type="image/svg+xml">
 <script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=10">
@@ -22,7 +22,7 @@
   <h1>Phone gestures for everyday actions</h1>
   <p class="lead">Shake the phone for the flashlight, flip it face down for silence, tap the back to pause music. Tukk recognizes gestures on the phone itself and runs the action right away.</p>
   <div class="cta"><a class="btn btn-primary" href="https://github.com/vkardin/tukk/releases/latest">Download APK</a><a class="btn btn-ghost" href="#gestures">See all gestures</a></div>
-  <p class="meta">Android 8.0 and later. No internet access, no accounts, no data collection.</p>
+  <p class="meta">Android 8.0 and later. No accounts, no data collection.</p>
  </div>
  <div class="demo">
   <div class="stage" role="img" aria-label="Tukk demo: a phone that reacts to gestures">
@@ -55,7 +55,7 @@
 
 <section class="block"><div class="wrap">
  <h2>Built to stay out of the way</h2>
- <div class="whys"><div class="why"><h3>Instant</h3><p>Gestures are recognized on the phone itself, and the action runs right away.</p></div><div class="why"><h3>Light on battery</h3><p>Only the sensors your gestures need are on. With the screen off they are read in batches.</p></div><div class="why"><h3>No accidental triggers</h3><p>Pocket detection, cooldowns, pauses during calls and charging, and a live test for every gesture.</p></div><div class="why"><h3>Private</h3><p>No internet permission, no accounts, no analytics. Settings stay on the phone.</p></div></div>
+ <div class="whys"><div class="why"><h3>Instant</h3><p>Gestures are recognized on the phone itself, and the action runs right away.</p></div><div class="why"><h3>Light on battery</h3><p>Only the sensors your gestures need are on. With the screen off they are read in batches.</p></div><div class="why"><h3>No accidental triggers</h3><p>Pocket detection, cooldowns, pauses during calls and charging, and a live test for every gesture.</p></div><div class="why"><h3>Private</h3><p>No accounts, no analytics. The network is used only to look for a new version on GitHub. Settings stay on the phone.</p></div></div>
 </div></section>
 
 <section id="privacy" class="block"><div class="wrap">
