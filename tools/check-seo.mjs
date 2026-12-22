@@ -37,6 +37,7 @@ for(const [url,doc] of docs){
  }
  check(!doc.querySelector('meta[http-equiv="refresh"]'),url+': automatic redirect');
  for(const e of doc.querySelectorAll('script:not([src])'))check(!e.textContent.includes('location.replace'),url+': JS redirect');
+ check(doc.querySelectorAll('script[data-cf-beacon]').length===1&&!!doc.querySelector('footer .counted'),url+': visit counter and its note');
  const schema=JSON.parse(doc.querySelector('script[type="application/ld+json"]').textContent);
  check(schema.url===url&&schema.inLanguage===lang,url+': structured data');
  const image=doc.querySelector('meta[property="og:image"]').content;
@@ -88,7 +89,7 @@ for(const [url] of docs){
  w.HTMLCanvasElement.prototype.getContext=()=>new Proxy({},{get:(_,key)=>key==='measureText'?()=>({width:20}):()=>{}});
  w.addEventListener('error',e=>errorsHere.push(e.error?.message||e.message));
  for(const script of [...d.querySelectorAll('script')]){
-  if(script.type==='application/ld+json')continue;
+  if(script.type==='application/ld+json'||script.dataset.cfBeacon)continue;
   const src=script.getAttribute('src');
   let code=src?read(new URL(src,url).pathname.slice(1)):script.textContent;
   if(src&&/(demo\.js|demo-controls\.js)/.test(src))continue;

@@ -43,7 +43,7 @@
         p_l4: 'The "access to all sites" permission is used only to find <video> elements on pages and draw the glow next to them. No other page content is read.',
         p_h2: 'Philips Hue (optional)',
         p_hue: 'Only if you turn on Philips Hue: to find your Hue bridge the extension may ask Philips’ discovery service (discovery.meethue.com), and then it talks only to your bridge on your home network to send light colours. The bridge key is stored in your browser.',
-        p_h3: 'This website', p_site: 'This site uses no cookies, trackers or ads. Your chosen language is remembered only in your browser.',
+        p_h3: 'This website', p_site: 'This site uses no cookies and has no ads. Visits are counted by Cloudflare Web Analytics: which page was opened, from which site, country, browser and device type. It sets no cookies and does not follow you from site to site. Your chosen language is remembered only in your browser.',
         p_h4: 'Changes', p_changes: 'If this policy changes, the new version will be published on this page with an updated date.',
         p_h5: 'Contact', p_contact: 'Questions: open an issue on GitHub:' },
       ru: { title: 'Video Glow — политика конфиденциальности', p_h: 'Политика конфиденциальности', p_date: 'Обновлено: 25.10.2026', p_back: '← Video Glow',
@@ -55,7 +55,7 @@
         p_l4: 'Доступ «ко всем сайтам» нужен только чтобы найти на странице элементы <video> и нарисовать рядом подсветку. Другое содержимое страниц не читается.',
         p_h2: 'Philips Hue (по желанию)',
         p_hue: 'Только если вы включите Philips Hue: чтобы найти мост Hue, расширение может обратиться к сервису поиска Philips (discovery.meethue.com), а дальше связывается только с вашим мостом в домашней сети и передаёт ему цвета. Ключ моста хранится в вашем браузере.',
-        p_h3: 'Этот сайт', p_site: 'Сайт не использует cookies, счётчики и рекламу. Выбранный язык запоминается только в вашем браузере.',
+        p_h3: 'Этот сайт', p_site: 'На сайте нет cookies и рекламы. Посещения считает Cloudflare Web Analytics: какую страницу открыли, с какого сайта пришли, страну, браузер и тип устройства. Он не ставит cookies и не следит за вами на других сайтах. Выбранный язык запоминается только в вашем браузере.',
         p_h4: 'Изменения', p_changes: 'Если политика изменится, новая версия появится на этой странице с новой датой.',
         p_h5: 'Связь', p_contact: 'Вопросы можно задать в разделе Issues на GitHub:' },
       uk: { title: 'Video Glow — політика конфіденційності', p_h: 'Політика конфіденційності', p_date: 'Оновлено: 25.10.2026', p_back: '← Video Glow',
@@ -67,7 +67,7 @@
         p_l4: 'Доступ «до всіх сайтів» потрібен лише щоб знайти на сторінці елементи <video> і намалювати поруч підсвітку. Інший вміст сторінок не читається.',
         p_h2: 'Philips Hue (за бажанням)',
         p_hue: 'Лише якщо ви ввімкнете Philips Hue: щоб знайти міст Hue, розширення може звернутися до сервісу пошуку Philips (discovery.meethue.com), а далі зв’язується лише з вашим мостом у домашній мережі й передає йому кольори. Ключ мосту зберігається у вашому браузері.',
-        p_h3: 'Цей сайт', p_site: 'Сайт не використовує cookies, лічильники й рекламу. Вибрана мова запам’ятовується лише у вашому браузері.',
+        p_h3: 'Цей сайт', p_site: 'На сайті немає cookies і реклами. Відвідування рахує Cloudflare Web Analytics: яку сторінку відкрили, з якого сайту прийшли, країну, браузер і тип пристрою. Він не ставить cookies і не стежить за вами на інших сайтах. Вибрана мова запам’ятовується лише у вашому браузері.',
         p_h4: 'Зміни', p_changes: 'Якщо політика зміниться, нова версія з’явиться на цій сторінці з новою датою.',
         p_h5: 'Зв’язок', p_contact: 'Питання можна поставити в розділі Issues на GitHub:' }
     };

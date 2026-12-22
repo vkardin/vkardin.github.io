@@ -18,3 +18,5 @@ body[data-family=uni-homebot] main p a,body[data-family=uni-homebot] main li a{t
  }
 
 .kofi-row{margin:18px 0 22px}.kofi{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:10px;background:var(--family-text,#eef0ea);color:var(--family-bg,#1b1d21)!important;font-weight:600;text-decoration:none}.kofi:hover{filter:brightness(.92)}.kofi-row{display:flex;flex-wrap:wrap;gap:10px}.kofi-alt{background:transparent;color:var(--family-text,#eef0ea)!important;border:1px solid var(--family-line,#363a41)}.kofi-alt:hover{filter:none;border-color:var(--family-muted,#a2a8b2)}
+
+.counted{flex-basis:100%;width:100%;margin:4px 0 0;font-size:14px;line-height:1.5;color:var(--family-muted,inherit)}

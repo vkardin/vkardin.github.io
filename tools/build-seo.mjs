@@ -252,7 +252,13 @@ function render(id,lang,kind) {
   const faq=[...doc.querySelectorAll('.faq details')].map(d=>({'@type':'Question',name:d.querySelector('summary').textContent.trim(),acceptedAnswer:{'@type':'Answer',text:[...d.children].filter(e=>e.tagName!=='SUMMARY').map(e=>e.textContent.trim()).join(' ')}}));
   if(kind==='index'&&faq.length){const e=doc.createElement('script');e.type='application/ld+json';e.textContent=JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',inLanguage:lang,mainEntity:faq}).replaceAll('<','\\u003c');doc.head.append(e);}
   // Styles cover static language links and stable screenshots before the first paint.
-  const css=doc.createElement('link');css.rel='stylesheet';css.href='/seo.css?v=5';doc.head.append(css);
+  const css=doc.createElement('link');css.rel='stylesheet';css.href='/seo.css?v=6';doc.head.append(css);
+  // Visits are counted without cookies; every page says so.
+  const note=doc.createElement('p');note.className='counted';
+  note.textContent={en:'Visits to this site are counted by Cloudflare Web Analytics, without cookies.',ru:'Посещения сайта считает Cloudflare Web Analytics, без cookies.',uk:'Відвідування сайту рахує Cloudflare Web Analytics, без cookies.'}[lang];
+  const foot=doc.querySelector('footer');(foot.querySelector('.wrap')||foot).append(note);
+  const beacon=doc.createElement('script');beacon.type='module';beacon.src='https://static.cloudflareinsights.com/beacon.min.js';
+  beacon.setAttribute('data-cf-beacon','{"token": "a5c267864a3f42f0832616e7be3807b0"}');doc.body.append(beacon);
   const dest=pagePath(id,lang,kind)+(kind==='index'?'index.html':'');
   write(dest.slice(1),dom.serialize().replace(/^[\t ]+$/gm,'')+'\n');urls.push(url);dom.window.close();
 }

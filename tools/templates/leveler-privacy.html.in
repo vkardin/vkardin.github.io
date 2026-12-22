@@ -44,7 +44,7 @@
         p_l4: 'The "access to all sites" permission is used only to find <video> and <audio> elements on pages, process their sound and change playback speed. No other page content is read.',
         p_h2: 'Browser sync',
         p_sync: 'Presets and per-site settings are kept in chrome.storage.sync. If sync is on in your browser, the browser itself (Google or Mozilla) copies them between your devices under its own privacy policy. Leveler has no server and never sees this data.',
-        p_h3: 'This website', p_site: 'This site uses no cookies, trackers or ads. Your chosen language is remembered only in your browser. If you send a message with the feedback form, it is delivered by FormSubmit.co to the developer’s email.',
+        p_h3: 'This website', p_site: 'This site uses no cookies and has no ads. Visits are counted by Cloudflare Web Analytics: which page was opened, from which site, country, browser and device type. It sets no cookies and does not follow you from site to site. Your chosen language is remembered only in your browser. If you send a message with the feedback form, it is delivered by FormSubmit.co to the developer’s email.',
         p_h4: 'Changes', p_changes: 'If this policy changes, the new version will be published on this page with an updated date.',
         p_h5: 'Contact', p_contact: 'Questions: open an issue on GitHub:' },
       ru: { title: 'Leveler — политика конфиденциальности', p_h: 'Политика конфиденциальности', p_date: 'Обновлено: 26.10.2026', p_back: '← Leveler',
@@ -56,7 +56,7 @@
         p_l4: 'Доступ «ко всем сайтам» нужен только чтобы найти на странице элементы <video> и <audio>, обработать их звук и менять скорость. Другое содержимое страниц не читается.',
         p_h2: 'Синхронизация браузера',
         p_sync: 'Пресеты и настройки сайтов хранятся в chrome.storage.sync. Если в браузере включена синхронизация, сам браузер (Google или Mozilla) переносит их между вашими устройствами по своей политике конфиденциальности. У Leveler нет сервера, и эти данные он не видит.',
-        p_h3: 'Этот сайт', p_site: 'Сайт не использует cookies, счётчики и рекламу. Выбранный язык запоминается только в вашем браузере. Если вы отправите сообщение через форму обратной связи, его доставит сервис FormSubmit.co на почту разработчика.',
+        p_h3: 'Этот сайт', p_site: 'На сайте нет cookies и рекламы. Посещения считает Cloudflare Web Analytics: какую страницу открыли, с какого сайта пришли, страну, браузер и тип устройства. Он не ставит cookies и не следит за вами на других сайтах. Выбранный язык запоминается только в вашем браузере. Если вы отправите сообщение через форму обратной связи, его доставит сервис FormSubmit.co на почту разработчика.',
         p_h4: 'Изменения', p_changes: 'Если политика изменится, новая версия появится на этой странице с новой датой.',
         p_h5: 'Связь', p_contact: 'Вопросы можно задать в разделе Issues на GitHub:' },
       uk: { title: 'Leveler — політика конфіденційності', p_h: 'Політика конфіденційності', p_date: 'Оновлено: 26.10.2026', p_back: '← Leveler',
@@ -68,7 +68,7 @@
         p_l4: 'Доступ «до всіх сайтів» потрібен лише щоб знайти на сторінці елементи <video> і <audio>, обробити їхній звук і змінювати швидкість. Інший вміст сторінок не читається.',
         p_h2: 'Синхронізація браузера',
         p_sync: 'Пресети й налаштування сайтів зберігаються в chrome.storage.sync. Якщо в браузері ввімкнена синхронізація, сам браузер (Google або Mozilla) переносить їх між вашими пристроями за своєю політикою конфіденційності. Leveler не має сервера й цих даних не бачить.',
-        p_h3: 'Цей сайт', p_site: 'Сайт не використовує cookies, лічильники й рекламу. Вибрана мова запам’ятовується лише у вашому браузері. Якщо ви надішлете повідомлення через форму зворотного зв’язку, його доставить сервіс FormSubmit.co на пошту розробника.',
+        p_h3: 'Цей сайт', p_site: 'На сайті немає cookies і реклами. Відвідування рахує Cloudflare Web Analytics: яку сторінку відкрили, з якого сайту прийшли, країну, браузер і тип пристрою. Він не ставить cookies і не стежить за вами на інших сайтах. Вибрана мова запам’ятовується лише у вашому браузері. Якщо ви надішлете повідомлення через форму зворотного зв’язку, його доставить сервіс FormSubmit.co на пошту розробника.',
         p_h4: 'Зміни', p_changes: 'Якщо політика зміниться, нова версія з’явиться на цій сторінці з новою датою.',
         p_h5: 'Зв’язок', p_contact: 'Питання можна поставити в розділі Issues на GitHub:' }
     };
