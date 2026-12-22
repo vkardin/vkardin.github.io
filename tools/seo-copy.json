@@ -156,17 +156,17 @@
     "en": [
       "Поріг (Porih) — a courier’s route right to the door",
       "A courier’s route right to the door",
-      "Porih for Android: addresses from a list or a share, the order of stops along the streets, navigation, the door code in large digits, and whether the power will be on when you arrive."
+      "Porih for Android: buildings with numbers and entrances on the map, the power schedule of each building, the order of stops, spoken navigation, door codes and the shift."
     ],
     "ru": [
       "Поріг — маршрут курьера до самой двери",
       "Маршрут курьера до самой двери",
-      "Поріг для Android: адреса списком или через «Поделиться», порядок объезда по улицам, навигация, код домофона крупными цифрами и будет ли свет, когда вы приедете."
+      "Поріг для Android: дома с номерами и подъездами на карте, график света каждого дома, порядок объезда, навигация голосом, код домофона и учёт смены."
     ],
     "uk": [
       "Поріг — маршрут кур’єра до самих дверей",
       "Маршрут кур’єра до самих дверей",
-      "Поріг для Android: адреси зі списку або «Поділитися», порядок об’їзду вулицями, навігація, код домофона великими цифрами і чи буде світло, коли ви приїдете."
+      "Поріг для Android: будинки з номерами й під’їздами на карті, графік світла кожного будинку, порядок об’їзду, навігація голосом, код домофона й облік зміни."
     ]
   }
 }

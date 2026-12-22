@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Поріг — маршрут кур’єра до самих дверей</title>
-<meta name="description" content="Поріг для Android: адреси зі списку або «Поділитися», порядок об’їзду вулицями, навігація, код домофона великими цифрами і чи буде світло, коли ви приїдете.">
+<meta name="description" content="Поріг для Android: будинки з номерами й під’їздами на карті, графік світла кожного будинку, порядок об’їзду, навігація голосом, код домофона й облік зміни.">
 <meta name="theme-color" content="#2463d8">
 <link rel="icon" href="/porih/logo.svg" type="image/svg+xml">
 <script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=10">
-<link rel="stylesheet" href="/porih/style.css?v=1">
+<link rel="stylesheet" href="/porih/style.css?v=2">
 </head>
 <body data-family="porih" style="--family-accent:#7fb0ff">
 <a class="family-skip" href="#family-content" data-family-word="skip">Перейти до вмісту</a><nav class="family-nav" aria-label="vkardin projects"><div class="family-nav-inner"><a class="family-brand" href="https://vkardin.github.io/"><span class="family-brand-by">by</span><span class="family-brand-name"><span class="family-brand-v">v</span>Kardin</span></a><div class="family-nav-links"></div></div></nav>
@@ -18,9 +18,9 @@
 <main>
 <section class="hero"><div class="wrap">
  <div class="hero-text">
-  <p class="status">Перша версія для Android уже на GitHub.</p>
+  <p class="status">Поріг 1.0 для Android.</p>
   <h1>Маршрут кур’єра до самих дверей</h1>
-  <p class="lead">Вставте список адрес із чату, і Поріг складе порядок об’їзду, доведе вулицями й покаже код домофона, щойно ви під під’їздом. А ще скаже, чи буде там світло.</p>
+  <p class="lead">Вставте список адрес із чату, і Поріг складе порядок об’їзду, доведе голосом і покаже код домофона, щойно ви під під’їздом. На карті видно номери будинків, під’їзди і де зараз є світло.</p>
   <div class="cta"><a class="btn btn-primary" href="https://github.com/vkardin/porih/releases/latest">Завантажити APK</a><a class="btn btn-ghost" href="#features">Що вміє</a></div>
   <p class="meta">Android 8.0 і новіші. Без реклами й акаунтів.</p>
  </div>
@@ -43,7 +43,7 @@
 
 <section id="features" class="block"><div class="wrap">
  <h2>Від списку в чаті до дверей</h2><p class="sub">Усе, що кур’єр робить між двома дверима, на одному екрані.</p>
- <ul class="glist"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><path d="M12 6.5v6M9 9.5h6"/></svg><div><b>Адреси як є</b><p>Пошук, список із чату або «Поділитися» із застосунку доставки. Під’їзд, поверх, квартиру, код і телефон Поріг знаходить у тексті сам.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg><div><b>Коротший порядок</b><p>Одна кнопка складає об’їзд за вулицями, а не навпростець. Порядок можна змінити вручну.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20V11a3 3 0 0 1 3-3h6m-4-4 4 4-4 4"/></svg><div><b>Навігація до дверей</b><p>Пішки, велосипедом або авто. Повороти великими літерами, перед кожним коротка вібрація.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v14M4 20h16M14 12v1"/></svg><div><b>Пам’ять під’їздів</b><p>Код і нотатка до будинку зберігаються й підставляються наступного разу.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-.8.7-1 1.300-1 2H9c0-.7-.2-1.300-1-2z"/></svg><div><b>Світло на момент приїзду</b><p>За графіками «Коли Є» біля кожної адреси видно, чи працюватимуть ліфт і домофон.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 17h4"/></svg><div><b>Однією рукою</b><p>Усі кнопки внизу екрана. Помилкове натискання можна скасувати.</p></div></li></ul>
+ <ul class="glist"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><path d="M12 6.5v6M9 9.5h6"/></svg><div><b>Адреси як є</b><p>Пошук, список із чату, знімок екрана із замовленням, голос або «Поділитися». Під’їзд, квартиру, код, телефон, суму й «до 14:30» Поріг знаходить сам.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6.5 9 4l6 2.500L21 4v13.500L15 20l-6-2.500L3 20zM9 4v13.500M15 6.500V20"/></svg><div><b>Карта, на якій видно будинки</b><p>Номери, під’їзди з квартирами, магазини, аптеки, світлофори. Світла, темна, докладна й об’ємна. Торкніться будинку, і відкриється все про нього.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-.8.7-1 1.300-1 2H9c0-.7-.2-1.300-1-2z"/></svg><div><b>Світло на кожному будинку</b><p>Колір показує, де світло є, а де ні. Графік на сьогодні й завтра, карта на будь-яку годину та об’їзд, який встигає до вимкнення.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v14M4 20h16M14 12v1"/></svg><div><b>Під’їзд за квартирою</b><p>Введіть квартиру, і Поріг покаже під’їзд та поверх. Де точних даних немає, рахує сам і пише «приблизно». Бракує під’їзду: поставте його на карті.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 20V11a3 3 0 0 1 3-3h6m-4-4 4 4-4 4"/></svg><div><b>Веде голосом і у фоні</b><p>Велосипедом, пішки або авто. Наступний поворот видно у сповіщенні, поки відкритий інший застосунок.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg><div><b>Порядок з розумом</b><p>Враховує вулиці, «привезти до», термінові замовлення, звідки забрати й години без світла.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5.500c0 4.500-3 7.500-7 9.500-4-2-7-5-7-9.500V6z"/></svg><div><b>Коли глушать GPS</b><p>Поріг веде далі за маршрутом і швидкістю, а місце можна вказати пальцем. У тривогу попередить і покаже укриття поруч.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.500"/></svg><div><b>Гроші й зміна</b><p>Сума, решта, готівка на руках, чайові, кілометри й час. Історія по днях.</p></div></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M10 17h4"/></svg><div><b>Однією рукою</b><p>Усі кнопки внизу екрана. Помилкове натискання можна скасувати.</p></div></li></ul>
 </div></section>
 
 <section class="block"><div class="wrap split">
@@ -53,12 +53,12 @@
 
 <section class="block"><div class="wrap">
  <h2>У дорозі</h2>
- <div class="whys"><div class="why"><h3>Без зв’язку</h3><p>Вулиці, будинки й графіки, які вже відкривалися, лишаються на телефоні.</p></div><div class="why"><h3>Час на кожну точку</h3><p>Коли будете біля кожних дверей і коли закінчите, з хвилинами на передачу.</p></div><div class="why"><h3>Дзвінок клієнту</h3><p>Якщо в тексті був номер, він за однією кнопкою.</p></div><div class="why"><h3>Оновлюється сам</h3><p>Нова версія ставиться просто із застосунку.</p></div></div>
+ <div class="whys"><div class="why"><h3>Без зв’язку</h3><p>Місто можна зберегти цілком: карта, будинки, під’їзди й маршрути працюють без інтернету.</p></div><div class="why"><h3>Повідомлення клієнту</h3><p>Готові тексти: «я біля під’їзду», «підкажіть код», «немає світла, зможете спуститися?».</p></div><div class="why"><h3>Віджет і плитка</h3><p>Наступна адреса на головному екрані та у швидких налаштуваннях.</p></div><div class="why"><h3>Оновлюється сам</h3><p>Нова версія ставиться, поки застосунок закритий.</p></div></div>
 </div></section>
 
 <section id="privacy" class="block"><div class="wrap">
  <h2>Просить лише потрібне</h2>
- <div class="table"><table><thead><tr><th scope="col">Дозвіл</th><th scope="col">Навіщо</th></tr></thead><tbody><tr><th scope="row">Геолокація</th><td>Вести маршрутом. Ваше місце нікуди не надсилається.</td></tr><tr><th scope="row">Інтернет</th><td>Карта, будинки, вулиці та графіки світла.</td></tr><tr><th scope="row">Встановлення застосунків, за бажанням</th><td>Лише щоб оновити сам Поріг.</td></tr></tbody></table></div>
+ <div class="table"><table><thead><tr><th scope="col">Дозвіл</th><th scope="col">Навіщо</th></tr></thead><tbody><tr><th scope="row">Геолокація</th><td>Вести маршрутом, зокрема коли відкритий інший застосунок. Ваше місце не записується на наших серверах.</td></tr><tr><th scope="row">Сповіщення</th><td>Наступний поворот і повітряна тривога.</td></tr><tr><th scope="row">Інтернет</th><td>Карта, будинки, вулиці, графіки світла й тривоги.</td></tr><tr><th scope="row">Мікрофон і камера</th><td>Поріг їх не просить: голос розпізнає і знімає сам телефон.</td></tr><tr><th scope="row">Встановлення застосунків, за бажанням</th><td>Лише щоб оновити сам Поріг.</td></tr></tbody></table></div>
 </div></section>
 
 <section id="status" class="block"><div class="wrap">
@@ -71,7 +71,7 @@
 
 <section id="faq" class="block"><div class="wrap narrow">
  <h2>Запитання</h2>
- <div class="faq"><details><summary>У яких містах працює?</summary><p>Адреси є по всій підконтрольній Україні, де відомі вулиці й будинки в OpenStreetMap. Графіки світла є там, де їх публікує обленерго.</p></details><details><summary>Чому немає мого будинку?</summary><p>Його може не бути в OpenStreetMap. Тоді Поріг ставить точку за сусіднім номером і пише про це, або затисніть потрібний будинок на карті.</p></details><details><summary>Чи враховує односторонній рух?</summary><p>Поки ні: у відкритих даних, якими користується Поріг, напрямку руху немає. За кермом дивіться на знаки.</p></details><details><summary>Куди потрапляють адреси й коди?</summary><p>Нікуди. Маршрут, коди й нотатки зберігаються лише на вашому телефоні.</p></details></div>
+ <div class="faq"><details><summary>У яких містах працює?</summary><p>По всій підконтрольній Україні, де відомі вулиці й будинки в OpenStreetMap. Графіки світла є там, де їх публікує обленерго.</p></details><details><summary>Чи всі під’їзди є на карті?</summary><p>Ні. На карті ті, що позначені в OpenStreetMap або додані кур’єрами. Для решти Поріг рахує під’їзд за квартирою і позначає його як приблизний.</p></details><details><summary>Чому немає мого будинку?</summary><p>Його може не бути в OpenStreetMap. Тоді Поріг ставить точку за сусіднім номером і пише про це, або затисніть потрібне місце на карті.</p></details><details><summary>Чи враховує односторонній рух?</summary><p>Так, для авто й велосипеда. Заторів Поріг не знає.</p></details><details><summary>Куди потрапляють адреси й коди?</summary><p>Маршрут, коди, нотатки, телефони й гроші лишаються на вашому телефоні. Додані під’їзди (місце, номер, квартири) можуть ставати спільними; це вимикається в налаштуваннях.</p></details></div>
 </div></section>
 
 <section class="family-section" id="more" aria-labelledby="family-title"></section>
