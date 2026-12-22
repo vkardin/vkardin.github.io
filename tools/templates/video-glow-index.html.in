@@ -118,6 +118,20 @@
       </div>
     </section>
 
+    <section class="block" id="faq">
+      <div class="wrap">
+        <h2 data-i18n="fq_title"></h2>
+        <div class="faq">
+          <details><summary data-i18n="fq1"></summary><p data-i18n="fa1"></p></details>
+          <details><summary data-i18n="fq2"></summary><p data-i18n="fa2"></p></details>
+          <details><summary data-i18n="fq3"></summary><p data-i18n="fa3"></p></details>
+          <details><summary data-i18n="fq4"></summary><p data-i18n="fa4"></p></details>
+          <details><summary data-i18n="fq5"></summary><p data-i18n="fa5"></p></details>
+          <details><summary data-i18n="fq6"></summary><p data-i18n="fa6"></p></details>
+        </div>
+      </div>
+    </section>
+
     <section class="block" id="feedback">
       <div class="wrap fb-cta">
         <div>

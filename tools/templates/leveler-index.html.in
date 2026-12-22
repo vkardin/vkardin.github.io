@@ -96,6 +96,8 @@
       <div class="wrap">
         <h2 data-i18n="q_title"></h2>
         <div class="faq">
+          <details><summary data-i18n="fq1"></summary><p data-i18n="fa1"></p></details>
+          <details><summary data-i18n="fq2"></summary><p data-i18n="fa2"></p></details>
           <details><summary data-i18n="q1"></summary><p data-i18n="a1"></p></details>
           <details><summary data-i18n="q2"></summary><p data-i18n="a2"></p></details>
           <details><summary data-i18n="q3"></summary><p data-i18n="a3"></p></details>

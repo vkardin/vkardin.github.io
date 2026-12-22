@@ -20,6 +20,7 @@ const T = {
   ru: {
     title: 'Leveler — ровная громкость в любом видео',
     fb_title: 'Есть идея или нашли ошибку?', fb_sub: 'Расскажите, чего не хватает. Лучшие идеи попадут в следующие версии.', fb_btn: 'Написать',
+    fq1: "Голоса тихие, а взрывы громкие. Что нажать?", fa1: "Выберите пресет «Диалоги громче». Для просмотра ночью возьмите «Ночной режим»: он выравнивает звук сильнее. Этого достаточно, остальное можно не трогать.", fq2: "Можно ли сделать тихое видео громче 100%?", fa2: "Да, до 400%. Ограничитель на выходе не даёт усиленному звуку перегружаться.",
     nav_features: 'Возможности', nav_install: 'Установить', nav_donate: 'Поддержать', nav_support: 'Обратная связь',
     hero_title: 'Тихие диалоги громче, взрывы тише',
     hero_lead: 'Leveler выравнивает громкость фильмов и сериалов прямо в браузере. Больше не нужно хвататься за звук на каждой сцене.',
@@ -67,6 +68,7 @@ const T = {
   uk: {
     title: 'Leveler — рівна гучність у будь-якому відео',
     fb_title: 'Маєте ідею чи знайшли помилку?', fb_sub: 'Розкажіть, чого бракує. Найкращі ідеї потраплять у наступні версії.', fb_btn: 'Написати',
+    fq1: "Голоси тихі, а вибухи гучні. Що натиснути?", fa1: "Оберіть пресет «Діалоги гучніше». Для перегляду вночі візьміть «Нічний режим»: він вирівнює звук сильніше. Цього досить, решту можна не чіпати.", fq2: "Чи можна зробити тихе відео гучнішим за 100%?", fa2: "Так, до 400%. Обмежувач на виході не дає підсиленому звуку перевантажуватися.",
     nav_features: 'Можливості', nav_install: 'Встановити', nav_donate: 'Підтримати', nav_support: 'Зворотний зв’язок',
     hero_title: 'Тихі діалоги гучніше, вибухи тихіше',
     hero_lead: 'Leveler вирівнює гучність фільмів і серіалів просто в браузері. Більше не треба хапатися за звук на кожній сцені.',
@@ -114,6 +116,7 @@ const T = {
   en: {
     title: 'Leveler — even loudness for any video',
     fb_title: 'Have an idea or found a bug?', fb_sub: 'Tell me what’s missing. The best ideas go into the next versions.', fb_btn: 'Write to us',
+    fq1: "Voices are too quiet and the action is too loud. What do I press?", fa1: "Choose the “Louder dialogue” preset. For watching at night take “Night mode”: it evens out the sound more strongly. That is enough, the other controls are optional.", fq2: "Can it make a quiet video louder than 100%?", fa2: "Yes, up to 400%. A limiter at the output keeps the boosted sound from clipping.",
     nav_features: 'Features', nav_install: 'Install', nav_donate: 'Donate', nav_support: 'Feedback',
     hero_title: 'Quiet dialogue louder, explosions softer',
     hero_lead: 'Leveler evens out the loudness of movies and shows right in your browser. No more reaching for the volume every scene.',

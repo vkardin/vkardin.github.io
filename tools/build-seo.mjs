@@ -200,7 +200,7 @@ function render(id,lang,kind) {
     if(el.matches('link[rel="canonical"],link[rel="alternate"][hreflang]'))continue;
     const v=el.getAttribute(attr);if(!v||v.startsWith('#')||/^(?:data:|mailto:|tel:|javascript:)/i.test(v))continue;
     const target=new URL(v,origin+sourcePath);if(target.origin!==origin)continue;
-    if(el.tagName==='SCRIPT'&&attr==='src')target.searchParams.set('v','seo-5');
+    if(el.tagName==='SCRIPT'&&attr==='src')target.searchParams.set('v','seo-6');
     // Localize cross-project navigation, cards and document links.
     const match=target.pathname.match(/^\/(video-glow|leveler|video-drift|snapt|uni-homebot|koly|porih|blackoutmode|tukk|klokko)\/(?:ru\/|uk\/|en\/)?(?:(index|support|privacy)\.html)?$/);
     if(attr==='href'&&el.tagName==='A'&&!el.hreflang) {
@@ -248,6 +248,9 @@ function render(id,lang,kind) {
   const schema=kind==='index'&&id!=='hub'?{'@context':'https://schema.org','@type':'SoftwareApplication',name:brand,url,inLanguage:lang,description,applicationCategory:['uni-homebot','porih','tukk','klokko','blackoutmode'].includes(id)?'UtilitiesApplication':'MultimediaApplication',operatingSystem:id==='snapt'?'Windows, macOS, Linux':id==='uni-homebot'?'Linux':['porih','tukk','klokko'].includes(id)?'Android 8.0+':id==='blackoutmode'?'Windows 10, Windows 11':'Chrome, Firefox',offers:{'@type':'Offer',price:'0',priceCurrency:'USD'},isAccessibleForFree:true,license:'https://opensource.org/licenses/MIT',image:origin+image,downloadUrl:stores[id]?.[0]||(id==='tukk'?'https://github.com/vkardin/tukk':`https://github.com/vkardin/${repos[id]}/releases/latest`),sameAs:[...(stores[id]||[]),...(chrome[id]?[chrome[id]]:[]),`https://github.com/vkardin/${repos[id]}`],author}:
     {'@context':'https://schema.org','@type':id==='hub'?'CollectionPage':'WebPage',name:title,url,inLanguage:lang,description,...(id==='hub'?{author,mainEntity:{'@type':'ItemList',itemListElement:Object.keys(repos).map((p,i)=>({'@type':'ListItem',position:i+1,url:origin+pagePath(p,lang)}))}}:{})};
   const json=doc.createElement('script');json.type='application/ld+json';json.textContent=JSON.stringify(schema).replaceAll('<','\\u003c');doc.head.append(json);
+  // Questions on the page, repeated as structured data word for word.
+  const faq=[...doc.querySelectorAll('.faq details')].map(d=>({'@type':'Question',name:d.querySelector('summary').textContent.trim(),acceptedAnswer:{'@type':'Answer',text:[...d.children].filter(e=>e.tagName!=='SUMMARY').map(e=>e.textContent.trim()).join(' ')}}));
+  if(kind==='index'&&faq.length){const e=doc.createElement('script');e.type='application/ld+json';e.textContent=JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',inLanguage:lang,mainEntity:faq}).replaceAll('<','\\u003c');doc.head.append(e);}
   // Styles cover static language links and stable screenshots before the first paint.
   const css=doc.createElement('link');css.rel='stylesheet';css.href='/seo.css?v=5';doc.head.append(css);
   const dest=pagePath(id,lang,kind)+(kind==='index'?'index.html':'');
