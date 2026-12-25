@@ -190,16 +190,16 @@ section.block.first { border-top: 0; padding-top: 32px; }
 .demo .doc-lines b:nth-child(1) { width: 46%; height: 22px; background: #26262a; }
 .demo .doc-lines b:nth-child(3n) { width: 82%; }
 .demo .doc-lines b:nth-child(4n) { width: 64%; }
-.pip { position: absolute; right: 4.5%; bottom: 6%; width: 48%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: radial-gradient(120% 90% at 30% 20%, #1d4e63, #141a33 55%, #0b0b0d); box-shadow: 0 0 0 1.5px rgba(94,234,212,.55), 0 20px 60px rgba(0,0,0,.55), 0 0 60px rgba(95,180,255,.25); animation: drift 7s ease-in-out infinite; }
+.pip { position: absolute; right: 4.5%; bottom: 6%; width: 48%; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: radial-gradient(120% 90% at 30% 20%, #1d4e63, #141a33 55%, #0b0b0d); box-shadow: 0 0 0 1.5px rgba(94,234,212,.55), 0 20px 48px rgba(0,0,0,.5); animation: drift 7s ease-in-out infinite; }
 .pip .wave { position: absolute; left: 10%; right: 10%; top: 26%; height: 22%; }
-.pip .sub { position: absolute; left: 50%; bottom: 31%; transform: translateX(-50%); background: rgba(0,0,0,.72); color: #fff; font-size: clamp(9px, 1.3vw, 13px); padding: 3px 10px; border-radius: 6px; white-space: nowrap; }
+.pip .sub { position: absolute; left: 50%; bottom: 31%; transform: translateX(-50%); background: rgba(0,0,0,.72); color: #fff; font-size: clamp(9px, 1.3vw, 13px); padding: 3px 10px; border-radius: 6px; white-space: nowrap; max-width: 92%; box-sizing: border-box; overflow: hidden; text-overflow: ellipsis; }
 .pip .panel { position: absolute; left: 4%; right: 4%; bottom: 6%; padding: 6px 10px; border-radius: 10px; background: rgba(13,16,23,.72); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,.08); }
 .pip .bar { height: 3px; border-radius: 3px; background: linear-gradient(90deg, #5eead4 38%, rgba(255,255,255,.2) 38%); margin-bottom: 6px; }
 .pip .ctl { display: flex; align-items: center; gap: 8px; color: #fff; font-size: clamp(8px, 1vw, 11px); }
 .pip .ctl i { width: 11px; height: 11px; border-radius: 3px; background: rgba(255,255,255,.8); }
 .pip .ctl em { font-style: normal; margin-left: auto; color: #5eead4; font-weight: 600; }
 .resume { position: absolute; left: 6%; bottom: 8%; display: flex; gap: 10px; align-items: center; padding: 9px 9px 9px 14px; border-radius: 12px; background: rgba(13,16,23,.9); border: 1px solid rgba(255,255,255,.08); font-size: clamp(10px, 1.2vw, 13px); color: #fff; }
-.resume span { background: linear-gradient(90deg, #5eead4, #5fb4ff); color: #06201d; padding: 4px 10px; border-radius: 8px; font-weight: 700; }
+.resume span { background: #5eead4; color: #06201d; padding: 4px 10px; border-radius: 8px; font-weight: 700; }
 @keyframes drift { 50% { transform: translateY(-8px); } }
 @media (prefers-reduced-motion: reduce) { .pip { animation: none; } }
 @media (max-width: 680px) { .resume { display: none; } .pip { width: 70%; } }

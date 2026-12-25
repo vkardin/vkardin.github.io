@@ -7,8 +7,8 @@
 <meta name="description" content="">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="/klokko/logo.svg" type="image/svg+xml">
-<script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=10">
-<link rel="stylesheet" href="/klokko/style.css?v=1"><link rel="stylesheet" href="/bands.css?v=1"><link rel="stylesheet" href="/klokko/colour.css?v=1">
+<script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=11">
+<link rel="stylesheet" href="/klokko/style.css?v=1"><link rel="stylesheet" href="/bands.css?v=4"><link rel="stylesheet" href="/klokko/colour.css?v=1"><link rel="stylesheet" href="/edges.css?v=4">
 </head>
 <body class="colour" data-family="klokko" style="--family-accent:#ff9e7a">
 <a class="family-skip" href="#family-content" data-family-word="skip">Перейти к содержимому</a><nav class="family-nav" aria-label="vkardin projects"><div class="family-nav-inner"><a class="family-brand" href="https://vkardin.github.io/"><span class="family-brand-by">by</span><span class="family-brand-name"><span class="family-brand-v">v</span>Kardin</span></a><div class="family-nav-links"><a href="https://vkardin.github.io/video-glow/">Video Glow</a><a href="https://vkardin.github.io/leveler/">Leveler</a><a href="https://vkardin.github.io/snapt/">Snapt</a><a href="https://vkardin.github.io/video-drift/">Video Drift</a><a href="https://vkardin.github.io/koly/">Коли Є</a><a href="https://vkardin.github.io/blackoutmode/">BlackoutMode</a><a href="https://vkardin.github.io/tukk/">Tukk</a><a href="https://vkardin.github.io/klokko/" aria-current="page">Klokko</a><a href="https://vkardin.github.io/klokko/">Klokko</a><a href="https://vkardin.github.io/uni-homebot/">UNI</a></div></div></nav>
@@ -74,6 +74,6 @@
 
 <footer class="foot"><div class="wrap"><span>© 2026 Klokko</span><a href="https://github.com/vkardin/klokko">GitHub</a><a href="https://github.com/vkardin/klokko/issues">Сообщить об ошибке</a><a href="https://vkardin.github.io/">Все проекты</a></div></footer>
 <script src="/klokko/app.js?v=1"></script>
-<script src="/family.js?v=10"></script>
+<script src="/family.js?v=11"></script>
 </body>
 </html>

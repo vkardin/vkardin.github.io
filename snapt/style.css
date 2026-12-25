@@ -110,7 +110,7 @@ nav .langs a[aria-current] { background: rgb(255 255 255 / .16); color: #fff; }
 /* Keys in the hint stay light in both themes */
 .demo .hint kbd { background: #ede9fe; border-color: #c4b5fd; color: #2e1065; }
 @keyframes grow { from { transform: scale(.94); } to { transform: scale(1); } }
-@media (max-width: 480px) { .demo .tools { display: none; } .demo .hint { font-size: 11px; } }
+@media (max-width: 480px) { .demo .tools { display: none; } }
 @media (prefers-reduced-motion: reduce) { .demo .sel { animation: none; } .btn { transition: none; } }
 
 /* Sections */

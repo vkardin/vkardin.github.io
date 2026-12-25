@@ -19,7 +19,7 @@
 <link rel="alternate" hreflang="uk" href="https://vkardin.github.io/snapt/uk/">
 <link rel="alternate" hreflang="x-default" href="https://vkardin.github.io/snapt/">
 <link rel="stylesheet" href="../style.css">
-<script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=10">
+<script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=11">
 <link rel="stylesheet" href="../demo-controls.css?v=1">
 </head>
 <body data-family="snapt" style="--family-accent:#b79bff">
@@ -236,7 +236,7 @@
 </footer>
 
 <script src="../app.js"></script>
-<script src="/family.js?v=10"></script>
+<script src="/family.js?v=11"></script>
 <script src="../demo-controls.js?v=1"></script>
 </body>
 </html>

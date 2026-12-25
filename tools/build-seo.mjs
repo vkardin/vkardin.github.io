@@ -184,7 +184,7 @@ function render(id,lang,kind) {
   const image=`/media/og/${id}-${lang}.png`;
   meta('og:site_name','vKardin',true);meta('og:image',origin+image,true);meta('og:image:width',String(ogSize(image)[0]),true);meta('og:image:height',String(ogSize(image)[1]),true);meta('og:image:alt',title,true);meta('twitter:card','summary_large_image');meta('twitter:title',title);meta('twitter:description',description);meta('twitter:image',origin+image);
   doc.querySelectorAll('link[rel="apple-touch-icon"]').forEach(e=>e.remove());
-  if(doc.body.classList.contains('product'))for(const f of ['bands','product']){const l=doc.createElement('link');l.rel='stylesheet';l.href=`/${f}.css?v=2`;doc.head.append(l);}
+  if(doc.body.classList.contains('product'))for(const f of ['bands','product','edges']){const l=doc.createElement('link');l.rel='stylesheet';l.href=`/${f}.css?v=4`;doc.head.append(l);}
   const touch=doc.createElement('link');touch.rel='apple-touch-icon';touch.href=id==='hub'?'/apple-touch-icon.png':`/family-assets/touch/${id}.png`;doc.head.append(touch);
   const canonical=doc.createElement('link');canonical.rel='canonical';canonical.href=url;doc.head.append(canonical);
   for(const l of [...langs,'x-default']){const e=doc.createElement('link');e.rel='alternate';e.hreflang=l;e.href=origin+pagePath(id,l==='x-default'?'en':l,kind);doc.head.append(e);}
@@ -200,7 +200,7 @@ function render(id,lang,kind) {
     if(el.matches('link[rel="canonical"],link[rel="alternate"][hreflang]'))continue;
     const v=el.getAttribute(attr);if(!v||v.startsWith('#')||/^(?:data:|mailto:|tel:|javascript:)/i.test(v))continue;
     const target=new URL(v,origin+sourcePath);if(target.origin!==origin)continue;
-    if(el.tagName==='SCRIPT'&&attr==='src')target.searchParams.set('v','seo-6');
+    if(el.tagName==='SCRIPT'&&attr==='src')target.searchParams.set('v','seo-7');
     // Localize cross-project navigation, cards and document links.
     const match=target.pathname.match(/^\/(video-glow|leveler|video-drift|snapt|uni-homebot|koly|porih|blackoutmode|tukk|klokko)\/(?:ru\/|uk\/|en\/)?(?:(index|support|privacy)\.html)?$/);
     if(attr==='href'&&el.tagName==='A'&&!el.hreflang) {

@@ -7,7 +7,7 @@
 <meta name="description" content="Porih for Android: buildings with numbers and entrances on the map, the power schedule of each building, the order of stops, spoken navigation, door codes and the shift.">
 <meta name="theme-color" content="#2463d8">
 <link rel="icon" href="/porih/logo.svg" type="image/svg+xml">
-<script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=10">
+<script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=11">
 <link rel="stylesheet" href="/porih/style.css?v=2">
 </head>
 <body data-family="porih" style="--family-accent:#7fb0ff">
@@ -79,6 +79,6 @@
 
 <footer class="foot"><div class="wrap"><span>© 2026 Поріг</span><a href="https://github.com/vkardin/porih">GitHub</a><a href="https://github.com/vkardin/porih/issues">Report a bug</a><a href="https://vkardin.github.io/">All projects</a></div></footer>
 <script src="/porih/app.js?v=1"></script>
-<script src="/family.js?v=10"></script>
+<script src="/family.js?v=11"></script>
 </body>
 </html>

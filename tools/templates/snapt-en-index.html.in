@@ -22,7 +22,7 @@
 <script>
 try { const lang=localStorage.getItem('vkardin-site-language')||'ru'; if(lang==='ru'||lang==='uk') location.replace(lang+'/'+location.hash); } catch { location.replace('ru/'+location.hash); }
 </script>
-<script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=10">
+<script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=11">
 <link rel="stylesheet" href="demo-controls.css?v=1">
 </head>
 <body data-family="snapt" style="--family-accent:#b79bff">
@@ -239,7 +239,7 @@ try { const lang=localStorage.getItem('vkardin-site-language')||'ru'; if(lang===
 </footer>
 
 <script src="app.js"></script>
-<script src="/family.js?v=10"></script>
+<script src="/family.js?v=11"></script>
 <script src="demo-controls.js?v=1"></script>
 </body>
 </html>

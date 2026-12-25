@@ -80,7 +80,7 @@ body.colour .band.wide h2{font-size:clamp(44px,6vw,92px)}
 .bands .d-snap::after{content:"";position:absolute;inset:0;background:rgba(8,8,16,.5)}
 .bands .sel{position:absolute;z-index:1;left:22%;top:24%;width:56%;height:54%;border:2px dashed #fff;backdrop-filter:brightness(2)}
 .bands .d-snap{cursor:crosshair;user-select:none}.bands .d-snap .sel,.bands .d-snap .scene{pointer-events:none}
-.bands .demo-snapt .scribble{z-index:2;right:6%;bottom:16px;color:#fff;pointer-events:none}
+.bands .demo-snapt .scribble{z-index:2;right:clamp(20px,4.4vw,64px);top:22px;color:#fff;pointer-events:none}
 @media(hover:none){.scribble.mouse{display:none}}
 .bands .sel b{position:absolute;left:-2px;bottom:calc(100% + 5px);padding:3px 9px;border-radius:4px;background:#fff;color:#14121c;font-size:15px;white-space:nowrap}
 .bands .sel b.in{bottom:auto;top:6px;left:6px}
@@ -145,7 +145,7 @@ body.colour .band.wide h2{font-size:clamp(44px,6vw,92px)}
 .bands .d-tukk[aria-pressed=false] .beam{opacity:0}.bands .d-tukk[aria-pressed=false] .bulb{fill:#6b3a25}
 .bands .d-tukk:active .ph{transform:rotate(-20deg) translate(-32px,24px)}
 .bands .demo-tukk .d-tukk{width:min(52%,350px);justify-self:end;margin-right:11%}
-.bands .demo-tukk .scribble{left:clamp(20px,4.4vw,64px);bottom:14px;color:#ffd9c4}
+.bands .demo-tukk .scribble{left:clamp(20px,4.4vw,64px);bottom:14px;color:#fff1e8}
 .bands .d-clk{height:86%;aspect-ratio:1}.bands .d-clk svg{width:100%;height:100%}
 .bands .demo-klokko .scribble{right:6%;bottom:16px;color:#ff9e7a}
 .bands .d-uni{width:min(78%,520px);display:grid;gap:12px;font-size:clamp(17px,1.5vw,21px);line-height:1.35}
@@ -198,3 +198,9 @@ body.colour .others h2{padding:0 clamp(20px,4.4vw,64px) 32px;font-size:clamp(32p
 @media(prefers-reduced-motion:reduce){#koly,.bands .face.lit,.bands .d-bat button i::after{transition:none!important}}
 @media(max-width:560px){.product .family-nav .family-nav-inner{column-gap:9px}.product .family-nav .product-brand{font-size:17px}.colour .family-settings-button{width:26px!important;min-width:0;padding:0}}
 @media(max-width:350px){.shelf a{padding-inline:12px 8px;gap:9px;font-size:15px}}
+
+/* On phones the links run past the edge: the fade says there are more */
+@media(max-width:560px){.colour .family-nav .family-nav-links{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),transparent)}.colour .family-nav-links::after{content:"";flex:0 0 24px}}
+.colour .family-settings-button{display:inline-grid;place-items:center;padding:0}
+.colour .product-brand{font-weight:600;letter-spacing:-.02em}
+@media(max-width:560px){.colour .product-brand img{display:none}body.colour .family-nav .family-nav-links a,body.colour .family-nav .family-nav-links .opt{display:inline-flex}}

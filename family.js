@@ -29,7 +29,7 @@
   const nav = document.querySelector('.family-nav-inner');
   if (!nav) return;
   const button = document.createElement('button');
-  button.type = 'button'; button.className = 'family-settings-button'; button.textContent = '⚙';
+  button.type = 'button'; button.className = 'family-settings-button'; button.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 8h8M18 8h2M4 16h2M12 16h8"/><circle cx="15" cy="8" r="2.6"/><circle cx="9" cy="16" r="2.6"/></svg>';
   const dialog = document.createElement('dialog'); dialog.className = 'family-settings-dialog';
   dialog.innerHTML = '<form method="dialog"><div class="family-settings-heading"><h2 id="family-settings-title"></h2><button class="family-close" value="close">×</button></div><label><span data-pref-label="motion"></span><select name="motion"><option value="auto"></option><option value="reduce"></option></select></label><p></p></form>';
   dialog.setAttribute('aria-labelledby','family-settings-title');
@@ -62,7 +62,7 @@ new MutationObserver(applyTags).observe(document.documentElement,{attributes:tru
 })();
 
 (() => {
- const labels={ru:{try:'Попробовать',features:'Возможности',install:'Установить',download:'Скачать',donate:'Поддержать',support:'Поддержка',code:'GitHub'},uk:{try:'Спробувати',features:'Можливості',install:'Встановити',download:'Завантажити',donate:'Підтримати',support:'Підтримка',code:'GitHub'},en:{try:'Try it',features:'Features',install:'Install',download:'Download',donate:'Donate',support:'Support',code:'GitHub'}};
+ const labels={ru:{try:'Попробовать',features:'Возможности',install:'Установить',download:'Скачать',donate:'Поддержать',support:'Помощь',code:'GitHub'},uk:{try:'Спробувати',features:'Можливості',install:'Встановити',download:'Завантажити',donate:'Підтримати',support:'Допомога',code:'GitHub'},en:{try:'Try it',features:'Features',install:'Install',download:'Download',donate:'Donate',support:'Help',code:'GitHub'}};
  function applyLanguage(){
   const lang=['ru','uk','en'].includes(document.documentElement.lang)?document.documentElement.lang:'ru';
   document.querySelectorAll('[data-family-label]').forEach(el=>el.textContent=labels[lang][el.dataset.familyLabel]);

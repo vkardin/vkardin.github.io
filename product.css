@@ -152,3 +152,28 @@ body[data-family=blackoutmode] .demo::before{display:none}
 [data-family=blackoutmode] .panel .bar{height:18px;border-radius:2px;background:#2e2611}[data-family=blackoutmode] .panel .bar i{border-radius:0}
 [data-family=blackoutmode] .panel .chip{min-height:46px;border:0;background:#2e2611;color:#fbf6e6}[data-family=blackoutmode] .panel .chip[aria-pressed=true]{background:#f6c945;color:#1c1600}
 @media(max-width:560px){[data-family=blackoutmode] .panel .p-metrics{grid-template-columns:auto auto}[data-family=blackoutmode] .panel .p-metric b{font-size:23px}}
+
+/* Demo and its controls are two blocks: the same gap everywhere */
+.product :is(.screen,.demo,.phone)+.fd-controls,.product .demo .fd-controls,.product .screen .fd-controls{margin-top:16px}
+/* Snapt: the key hint sits under the picture's selection, in the font of the page */
+.product .demo .hint{display:flex;align-items:center;gap:6px;color:#16161a;font-size:14px;border-radius:8px;bottom:12px}
+.product .demo .hint kbd{font:600 13px/1.4 var(--family-body);padding:2px 7px;color:#16161a;background:#dcdad4;border:0}
+@media(max-width:560px){.product .demo .hint{font-size:12px;gap:4px;padding:5px 8px;bottom:8px}.product .demo .hint kbd{font-size:11px;padding:1px 5px}}
+body[data-family=tukk] .gesture{border-radius:8px;font-size:16px;min-height:46px;color:#fff;background:#00000026;border-color:#ffffff59}
+body.product[data-family=tukk] .hero .try{color:#fff!important;opacity:1;position:relative;z-index:1}
+/* Phones: the sign stands beside the text, so a section is a list and not a long column */
+@media(max-width:560px){
+  .product :is(.grid,.glist)>:has(>.ico,>svg,>.ic){display:grid!important;grid-template-columns:36px minmax(0,1fr);gap:0 16px;align-content:start}
+  .product :is(.grid,.glist)>*>:is(.ico,svg,.ic){grid-row:1/span 4;width:34px;height:34px;margin:0;line-height:34px}
+  .product :is(.grid,.glist)>*>:is(.ico,.ic) svg{width:34px;height:34px;margin:0}
+  .product :is(.grid,.glist)>:has(>.ico,>svg,>.ic)>:not(.ico,svg,.ic){grid-column:2}
+  .product footer a,.product .foot a{display:inline-flex;align-items:center;min-height:32px}
+  body[data-family=leveler] .demo-h{flex-wrap:wrap;gap:2px 12px}
+}
+/* Ten features of UNI fill two even columns */
+@media(min-width:961px){body[data-family=uni-homebot] #features :is(.grid,.glist){grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 80px}}
+/* Video Drift: the caption stays inside the small window, and the page behind it does not glow */
+.product section .pip .sub{font-size:clamp(9px,1.3vw,15px);line-height:1.3;margin:0;color:#fff;max-width:94%;white-space:nowrap}
+body[data-family=video-drift] .screen:is(.screen,.screen)::before,body[data-family=video-drift] .screen::after{display:none}
+body[data-family=uni-homebot] .hero .fd-controls{margin-top:28px}
+@media(max-width:680px){.product section .pip .sub{bottom:48%}.product .pip .wave{top:12%}}

@@ -7,7 +7,7 @@
 <meta name="description" content="BlackoutMode для Windows: когда пропала розетка, снижает расход ноутбука, считает, на сколько хватит батареи и павербанка, и возвращает всё как было, когда дали свет. Бесплатно, код открыт.">
 <meta name="theme-color" content="#1b1d21">
 <link rel="icon" href="/blackoutmode/logo.svg" type="image/svg+xml">
-<script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=10">
+<script src="/family-head.js?v=10"></script><link rel="stylesheet" href="/family.css?v=11">
 <link rel="stylesheet" href="/blackoutmode/style.css?v=1">
 </head>
 <body data-family="blackoutmode" style="--family-accent:#f2b84b">
@@ -78,6 +78,6 @@
 
 <footer class="foot"><div class="wrap"><span>© 2026 BlackoutMode</span><a href="https://github.com/vkardin/blackoutmode">GitHub</a><a href="https://github.com/vkardin/blackoutmode/issues">Сообщить об ошибке</a><a href="https://vkardin.github.io/">Все проекты</a></div></footer>
 <script src="/blackoutmode/app.js?v=1"></script>
-<script src="/family.js?v=10"></script>
+<script src="/family.js?v=11"></script>
 </body>
 </html>
